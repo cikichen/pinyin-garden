@@ -3,6 +3,7 @@ let clapAudioContext=null;
 function tapClap(){try{const C=window.AudioContext||window.webkitAudioContext;if(!C)return;clapAudioContext=clapAudioContext||new C();const c=clapAudioContext;if(c.state==='suspended')c.resume();const n=c.createBuffer(1,Math.floor(c.sampleRate*.11),c.sampleRate),a=n.getChannelData(0);for(let i=0;i<a.length;i++)a[i]=(Math.random()*2-1)*Math.exp(-5*i/a.length)*.09;const src=c.createBufferSource();src.buffer=n;src.connect(c.destination);src.start()}catch{}}
 let funTimer=null,songAudio=null,songFrame=null,bubbleSession=null,pairSession=null;
 function closePlayground(){
+ if(typeof closePhaser==='function')closePhaser();
  clearTimeout(funTimer);funTimer=null;
  if(songAudio){songAudio.pause();songAudio=null}
  if(songFrame){cancelAnimationFrame(songFrame);songFrame=null}
