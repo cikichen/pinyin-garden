@@ -56,8 +56,8 @@ Object.assign(PinyinScene.prototype,{
   this.btn(350,578,315,77,'🔊 听一听 · 跟读',listen,0x58a575,'#fff',28);this.btn(155,684,242,69,'‹ 上一张',()=>this.lesson(g,Math.max(0,i-1)),0x96aeb2,'#fff',26);this.btn(545,684,242,69,i===g.items.length-1?'去闯关 →':'下一张 ›',()=>i===g.items.length-1?this.go('quiz',{g}):this.lesson(g,i+1));this.setStatus(seen(g,i)?'这张已经学过，继续复习。':'点击听音，认识今天的新拼音。');if($('#engineProgress'))$('#engineProgress').textContent=count(g)+' / '+g.items.length+' 已读'
  },
  quizRound(){if(this.round>=this.items.length)return this.finish('quiz:'+this.g.id,this.items.length,'完成听音挑战，真棒！');this.clear();this.hubBackground('pair');this.progress(this.round,this.items.length);this.heading('听音找拼音',this.g.title);this.miss=false;const n=this.items[this.round],a=this.g.items[n],g=this.g,ch=g.id==='blend'?a[3]:a[2];this.audioTarget=ch;this.image(350,280,'turtle',175,140);this.btn(350,407,285,80,'🔊 播放声音',()=>this.hear());const list=shuffled([n,...shuffled(g.items.map((_,j)=>j).filter(j=>j!==n)).slice(0,3)]);list.forEach((v,j)=>{const label=g.id==='blend'?g.items[v][2]:g.items[v][0];const b=this.tile(label,180+(j%2)*340,525+Math.floor(j/2)*107,282,94);b.on('pointerup',()=>{if(this.lock)return;if(v===n){this.lock=true;if(!this.miss)this.first++;awardFun();this.burst(b.x,b.y);this.hear();this.setStatus('答对啦！+1 星');this.wait(790,()=>{this.round++;this.quizRound()})}else{this.reject(b);b.disableInteractive();b.setAlpha(.45);this.hear()}})});this.setStatus('点击声音按钮，再选正确拼音。');this.hear()},
- gardenSelect(){this.clear();this.hubBackground('garden');this.heading('字母花园','选择一块花圃，认识拼音种子');const sets=[groups[0],groups[2],groups[1]];let y=172;
-  sets.forEach((g)=>{this.rect(350,y+15,630,62,0xdbedc9,0xb7d5aa,16);this.icon(65,y+15,g.icon,45);this.text(110,y+15,g.title,27,'#456b47',{align:'left'}).setOrigin(0,.5);this.text(575,y+15,flowerCount(g.id)+'/'+g.items.length,22,'#6a814c');y+=79;const packs=Math.ceil(g.items.length/6);for(let n=0;n<packs;n++){const start=n*6,end=Math.min(start+6,g.items.length),completed=g.items.slice(start,end).filter((_,i)=>state.reward.garden[g.id+':'+(start+i)]).length;const x=350+(n-(packs-1)/2)*157;this.rect(x,y,144,82,0xfff8e6,0xd8bf8c,15);this.text(x,y-15,'花圃 '+(n+1),24,'#61784c');this.text(x,y+15,completed+'/'+(end-start)+' 朵',20,'#807341');const z=this.add.zone(x,y,144,82).setInteractive({useHandCursor:true});z.on('pointerup',()=>this.go('garden',{g,pack:n}))}y+=100});this.setStatus('每次学习一小组，种出你的拼音花园。')},
+ gardenSelect(){this.clear();this.hubBackground('garden');this.heading('字母花园','选择一块花圃，认识拼音种子');const sets=[groups[0],groups[2],groups[1]];let y=180;
+  sets.forEach((g)=>{this.rect(350,y,630,55,0xfff7db,0xc4a56c,16);this.icon(65,y,g.icon,38);this.text(110,y,g.title,27,'#38523b',{align:'left'}).setOrigin(0,.5);this.text(575,y,flowerCount(g.id)+'/'+g.items.length,25,'#38523b');y+=85;const packs=Math.ceil(g.items.length/6);for(let n=0;n<packs;n++){const start=n*6,end=Math.min(start+6,g.items.length),completed=g.items.slice(start,end).filter((_,i)=>state.reward.garden[g.id+':'+(start+i)]).length;const x=350+(n-(packs-1)/2)*157;this.rect(x,y,144,82,0xfff8e6,0xd8bf8c,15);this.text(x,y-15,'花圃 '+(n+1),24,'#61784c');this.text(x,y+15,completed+'/'+(end-start)+' 朵',20,'#807341');const z=this.add.zone(x,y,144,82).setInteractive({useHandCursor:true});z.on('pointerup',()=>this.go('garden',{g,pack:n}))}y+=100});this.setStatus('每次学习一小组，种出你的拼音花园。')},
  albumScene(tab='stickers',page=0){
   this.clear();this.hubBackground('forge');this.heading('奖励城堡','收集贴纸和奖杯，装饰你的收藏');
   const tabs=[['stickers','贴纸'],['trophies','奖杯'],['flowers','花园'],['words','宝物'],['progress','进度']];
@@ -97,6 +97,27 @@ Object.assign(PinyinScene.prototype,{
    });this.setStatus('学习进度、星星和花朵都已保存在当前浏览器。');
    if($('#engineProgress'))$('#engineProgress').textContent=learned()+' / '+total+' 已认识';
   }
+ },
+ flowerBloomScene({label,ch,result,round,completed,totalRounds,nextLabel,next,onHear}){
+  this.clear();this.scenePlate(this.mode==='guidestep'?'garden-path':'garden');
+  this.progress(completed,totalRounds);
+  this.heading('开花啦！',result.fresh?'你的拼音花园又多了一朵花':'这朵花已经在你的收藏里');
+  this.audioTarget=ch;this.hearOverride=onHear||(()=>speak(ch));this.lock=true;
+  // Separate zones: HUD 0–133, flower stage 153–503, rewards 521–617, action 639–721.
+  this.add.ellipse(350,478,260,55,0x627d40,.23);
+  this.image(350,420,'pot',208,165);
+  const flower=this.image(350,269,'flower'+round%6,190,192);
+  const sx=flower.scaleX,sy=flower.scaleY;
+  if(!this.reduce){flower.setScale(.12);this.tweens.add({targets:flower,scaleX:sx,scaleY:sy,duration:460,ease:'Sine.easeOut'})}
+  this.rect(120,244,164,105,0xfff6df,0xd2a671,18);
+  this.letter(120,225,label,label.length>4?35:49,'#28583f');
+  this.text(120,271,ch,30,'#624321');
+  this.btn(577,244,156,69,'🔊 再听',()=>this.hear(),0x648eae,'#fff',26);
+  this.image(111,426,'turtle',110,107);this.reactMascot('cheer');
+  this.flowerRewardCard(350,569,label,ch,result);
+  this.btn(350,677,470,77,nextLabel,next,0x4e9c69,'#fff',32);
+  this.burst(350,254);this.hear();
+  this.setStatus('开花啦！'+label+' · '+ch+' · '+(result.stars?'获得 '+result.stars+' 颗星星':'复习成功')+'，'+(result.fresh?'新花已收藏':'花朵已收藏'));
  },
  flowerRewardCard(x,y,label,ch,result){
   this.rect(x,y,590,96,0xfff6d8,0xe1b04d,20);

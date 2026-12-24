@@ -84,13 +84,35 @@ class PinyinScene extends Phaser.Scene{
  gardenLearn(){
   this.clear();if(this.round>=this.items.length){if(flowerCount('vowel')>=6)badge('garden');return this.finish('garden:'+this.g.id+':'+this.options.pack,this.items.length,'每朵花都是你学会的拼音！')}
   this.miss=false;const i=this.items[this.round],r=this.g.items[i];this.audioTarget=r[2];this.bg('garden');this.progress(this.round,this.items.length);this.heading('认识新种子','听例字，跟着读一读');
-  this.rect(350,242,486,184,0xfff9e4,0xd5b77e,24);this.letter(240,234,r[0],80,'#427c50');this.icon(435,193,r[3],74);this.letter(450,246,r[1],34,'#478354');this.text(450,291,r[2],36);
-  this.image(355,484,'pot',210,174);this.image(550,465,'flower'+this.round%6,105,135);this.btn(220,374,208,59,'🔊 听例字',()=>this.hear());this.btn(470,374,230,59,'去种花 →',()=>this.gardenPlant());this.info(r[4]||'记住这个拼音，再找它的种子');this.btn(350,650,260,74,'开始种花',()=>this.gardenPlant())
+  this.rect(350,299,594,283,0xfff9e4,0xd5b77e,24);
+  this.letter(183,286,r[0],Math.min(88,250/Math.max(1,r[0].length*.68)),'#427c50');const illustration=this.icon(490,241,r[3],109);this.hearOverride=()=>{speak(r[2]);this.animateIllustration(illustration,r[2],r[1])};illustration?.setInteractive({useHandCursor:true}).on('pointerup',()=>this.hear());this.letter(490,337,r[1],37,'#478354');this.text(490,395,r[2],40,'#634324');
+  this.btn(350,492,390,77,'🔊 听例字',()=>this.hear(),0x648eae,'#fff',32);
+  this.rect(350,570,600,56,0xfff6df,0xd9b87b,15);this.text(350,570,r[4]||'记住这个拼音，再找它的种子',26,'#38593c');
+  this.btn(350,675,470,82,'去种花 →',()=>this.gardenPlant(),0x4e9c69,'#fff',34);
+  this.setStatus('先听例字，再去种花。');
  }
  gardenPlant(){
-  const i=this.items[this.round],r=this.g.items[i];this.clear();this.bg('garden');this.progress(this.round,this.items.length);this.heading('把种子种进花盆',this.g.id==='initial'?'听例字，找开头的声母':'听例字，找里面的韵母');this.audioTarget=r[2];this.rect(350,200,270,102);this.icon(300,197,r[3],66);this.text(397,197,r[2],42);this.btn(548,200,150,64,'🔊 听',()=>this.hear());
-  this.add.ellipse(350,480,322,106,0xffebad,.42).setStrokeStyle(3,0xefd283);this.image(350,435,'pot',270,224);const dropHint=this.text(350,558,'拖到花盆',23,'#8c653a');
-  const choices=shuffled([i,...shuffled(this.g.items.map((_,j)=>j).filter(j=>j!==i)).slice(0,3)]).map(j=>this.g.items[j][0]);this.info('把正确的种子放进花盆');const tiles=this.tray(choices,(v,p,o)=>{if(this.lock)return;if(v!==r[0])return this.reject(o,'不是这颗种子，听听再选！');this.lock=true;tiles.forEach(x=>x.destroy());if(!this.miss)this.first++;const seed=this.image(350,366,'seed',66,58);this.burst(350,401);this.setStatus('种好啦！点水壶浇水');const water=this.btn(350,640,235,75,'💧 浇水',()=>{water.zone.disableInteractive();const can=this.image(485,310,'can',130,108).setFlipX(true).setAngle(-48);const a=-48*Math.PI/180,dx=-can.displayWidth*.43,dy=-can.displayHeight*.32,spoutX=can.x+dx*Math.cos(a)-dy*Math.sin(a),spoutY=can.y+dx*Math.sin(a)+dy*Math.cos(a);for(let j=0;j<10;j++){const d=this.add.ellipse(spoutX+(j%3-1)*5,spoutY+4,9,19,0x69c8e5);this.tweens.add({targets:d,x:352+j%3*12,y:380,alpha:0,duration:420,delay:j*45,onComplete:()=>d.destroy()})}this.wait(650,()=>{seed.destroy();can.destroy();water.box.destroy();water.zone.destroy();dropHint.destroy();const f=this.image(350,323,'flower'+this.round%6,185,220);const sx=f.scaleX,sy=f.scaleY;f.setScale(.05);this.tweens.add({targets:f,scaleX:sx,scaleY:sy,duration:this.reduce?20:600,ease:'Back.easeOut'});const result=growReward(this.g,i,{repeatStar:true});this.flowerRewardCard(350,550,r[0],r[2],result);this.letter(350,265,r[0],56);if($('#engineProgress'))$('#engineProgress').textContent=(this.round+1)+' / '+this.items.length+' 朵';this.burst(350,319);this.hear();this.setStatus('开花啦！'+r[0]+' · '+r[2]+' ⭐');this.btn(350,640,235,75,'下一朵花 →',()=>{this.round++;this.gardenLearn()})})});}, {target:p=>this.inRect(p.x,p.y,350,430,330,240)});this.hear()
+  const i=this.items[this.round],r=this.g.items[i];this.clear();this.bg('garden');this.progress(this.round,this.items.length);
+  this.heading('把种子种进花盆',this.g.id==='initial'?'听例字，找开头的声母':'听例字，找里面的韵母');this.audioTarget=r[2];
+  this.toyArt(350,220,'plaque-small',610,155,true);const picture=this.icon(160,220,r[3],90);this.toyTitle(350,201,'听一听',36,'#3e7754');this.toyTitle(350,242,'找对应的拼音',25,'#654e32');
+  const hear=()=>{speak(r[2]);this.animateIllustration(picture,r[2],r[1])};this.hearOverride=hear;
+  this.btn(560,220,125,74,'🔊 听',hear,0x648eae,'#fff',26);
+  this.image(350,435,'pot',220,183);
+  const choices=shuffled([i,...shuffled(this.g.items.map((_,j)=>j).filter(j=>j!==i)).slice(0,3)]).map(j=>this.g.items[j][0]);
+  this.setStatus('点选正确种子，或拖到花盆。');
+  const tiles=this.tray(choices,(v,p,o)=>{
+   if(this.lock)return;if(v!==r[0]){this.reject(o,'不是这颗种子，听听再选！');this.hear();return}
+   this.lock=true;tiles.forEach(x=>x.destroy());if(!this.miss)this.first++;this.image(350,405,'seed',75,68);this.burst(350,408);this.setStatus('种对了！请点水壶浇水。');
+   let watering=false;const jug=this.image(570,435,'can',140,130).setFlipX(true).setInteractive({useHandCursor:true});
+   const pour=()=>{
+    if(watering)return;watering=true;water.zone.disableInteractive();jug.disableInteractive();jug.setPosition(493,345).setAngle(-48);
+    const a=-48*Math.PI/180,dx=-jug.displayWidth*.43,dy=-jug.displayHeight*.32,spoutX=jug.x+dx*Math.cos(a)-dy*Math.sin(a),spoutY=jug.y+dx*Math.sin(a)+dy*Math.cos(a);
+    for(let j=0;j<11;j++){const d=this.add.ellipse(spoutX+(j%3-1)*5,spoutY+4,9,19,0x6acded);this.tweens.add({targets:d,x:347+j%4*11,y:407,alpha:0,duration:this.reduce?20:440,delay:this.reduce?0:j*35,onComplete:()=>d.destroy()})}
+    this.wait(550,()=>{const result=growReward(this.g,i,{repeatStar:true});this.flowerBloomScene({label:r[0],ch:r[2],result,round:i,completed:this.round+1,totalRounds:this.items.length,nextLabel:'下一朵花 →',next:()=>{this.round++;this.gardenLearn()}})});
+   };
+   const water=this.btn(350,665,485,92,'💧 给小花浇水',pour,0x5c9bc2,'#fff',35);
+   this.draggable(jug,p=>{if(this.inRect(p.x,p.y,350,432,325,255)){pour();return true}this.setStatus('把水壶拖到花盆，或者点浇水按钮。');return false},pour)
+  },{y:655,w:150,h:108,cols:4,target:p=>this.inRect(p.x,p.y,350,440,280,230)});this.hear()
  }
  forgePick(){
   this.clear();this.bg('forge');this.heading('魔法炼字工坊','把两个拼音积木拖进魔法锅，再搅拌');this.image(350,332,'forge',240,200);this.rect(210,460,190,78,0xdbeef5,0x9ccada);this.rect(490,460,190,78,0xf3e3fb,0xcbb4df);this.letter(210,460,this.forgeInitial||'声母',this.forgeInitial?52:27);this.letter(490,460,this.forgeFinal||'韵母',this.forgeFinal?52:27);this.text(350,460,'＋',45);
