@@ -1,13 +1,13 @@
 'use strict';
 // Positive, skill-based rewards. Existing learning data is never reset.
 const STICKERS=[
- ['hello','🐢','小龟伙伴','认识第一张拼音卡',()=>learned()>=1],
+ ['hello','🐰','小兔伙伴','认识第一张拼音卡',()=>learned()>=1],
  ['rainbow','🌈','彩虹精灵','认识 6 张拼音卡',()=>learned()>=6],
  ['seed','🌱','小小园丁','种出第一朵拼音花',()=>flowerCount()>=1],
  ['sunflower','🌻','太阳花','种满 6 个单韵母',()=>flowerCount('vowel')>=6],
  ['butterfly','🦋','蝴蝶信使','种满 18 个复韵母和鼻韵母',()=>flowerCount('final')>=18],
  ['bee','🐝','勤劳小蜜蜂','种满 23 个声母',()=>flowerCount('initial')>=23],
- ['magic','🔮','魔法小龟','发现 5 个汉字宝物',()=>!!state.badges.forge],
+ ['magic','🔮','魔法小兔','发现 5 个汉字宝物',()=>!!state.badges.forge],
  ['gem','💎','宝石精灵','完成一次寻宝洞',()=>!!state.badges.magic],
  ['train','🚂','小火车','完成一次词语火车',()=>!!state.badges.train],
  ['bubble','🐠','泡泡小鱼','完成一次抓泡泡',()=>hasResult('bubble:')],

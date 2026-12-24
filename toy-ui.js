@@ -21,7 +21,7 @@ Object.assign(PinyinScene.prototype,{
    c.width=width*res;c.height=height*res;const ctx=c.getContext('2d');ctx.scale(res,res);ctx.font=font;ctx.textAlign=spec.align;ctx.textBaseline='middle';ctx.fillStyle=spec.color;ctx.lineJoin='round';if(spec.stroke){ctx.strokeStyle=spec.stroke;ctx.lineWidth=spec.strokeThickness||1}
    if(spec.shadow){ctx.shadowColor=spec.shadow.color||'#0004';ctx.shadowOffsetX=spec.shadow.offsetX||0;ctx.shadowOffsetY=spec.shadow.offsetY||0;ctx.shadowBlur=spec.shadow.blur||0}
    const tx=spec.align==='left'?pad:spec.align==='right'?width-pad:width/2;lines.forEach((l,i)=>{const ty=pad+lineHeight*(i+.5);if(spec.stroke)ctx.strokeText(l,tx,ty);ctx.fillText(l,tx,ty)});
-   const next='safe-glyph-'+(scene._safeGlyphId=(scene._safeGlyphId||0)+1);scene.textures.addCanvas(next,c);
+   const next='safe-glyph-'+scene.epoch+'-'+(scene._safeGlyphId=(scene._safeGlyphId||0)+1);scene.textures.addCanvas(next,c);
    if(!obj){obj=scene.add.image(x,y,next).setScale(1/res);obj.once('destroy',()=>{if(current&&scene.textures?.exists(current))scene.textures.remove(current)})}else{obj.setTexture(next).setScale(1/res);if(current&&scene.textures.exists(current))scene.textures.remove(current)}
    current=next;return obj;
   };render();
@@ -48,8 +48,8 @@ Object.assign(PinyinScene.prototype,{
   const width=Math.min(maxWidth+10,Math.ceil(measured*size/Math.max(1,parseInt(cc.font)))+18);
   c.width=Math.max(30,width*2);c.height=Math.ceil((size*1.5+12)*2);
   const ctx=c.getContext('2d');ctx.scale(2,2);ctx.font=font(size);ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillStyle=color;ctx.fillText(String(label),c.width/4,c.height/4);
-  key='ui-label-'+key;if(this.textures.exists(key))this.textures.remove(key);
-  this.textures.addCanvas(key,c);return this.add.image(x,y,key).setScale(.5);
+  key='ui-label-'+this.epoch+'-'+key+'-'+(this._plaqueGlyphId=(this._plaqueGlyphId||0)+1);
+  this.textures.addCanvas(key,c);const obj=this.add.image(x,y,key).setScale(.5);obj.once('destroy',()=>{if(this.textures?.exists(key))this.textures.remove(key)});return obj;
  },
  heading(t,sub){
   this.toyArt(350,79,'plaque',660,108,true);
