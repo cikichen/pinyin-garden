@@ -114,9 +114,21 @@ Object.assign(PinyinScene.prototype,{
   this.image(350,420,'pot',228,172);
   // Root the sprite in the soil; the root leaves cover the original seed, not the pot face.
   const flower=this.image(350,383,'flower'+round%6,194,148).setOrigin(.5,1);
-  const sx=flower.scaleX,sy=flower.scaleY;
-  if(!this.reduce){flower.setScale(.12);this.tweens.add({targets:flower,scaleX:sx,scaleY:sy,duration:490,ease:'Sine.easeOut'})}
-  this.image(133,435,'turtle',112,107);this.reactMascot('cheer');
+  const sx=flower.scaleX,sy=flower.scaleY,started=this.time.now;
+  let flowerTap=-Infinity,rabbitTap=-Infinity;
+  flower.setInteractive({useHandCursor:true});
+  const rabbitShadow=this.add.ellipse(133,484,74,17,0x425d2b,.22);
+  const pet=this.add.sprite(133,435,'story-mascot','mascot-ready').setScale(107/384).setInteractive({useHandCursor:true});
+  const petScale=107/384;
+  const updateGarden=()=>{
+   const elapsed=this.time.now-started,f=BloomMotion.flower(elapsed,flowerTap,this.reduce),r=BloomMotion.rabbit(elapsed,rabbitTap,this.reduce);
+   flower.setScale(sx*f.sx,sy*f.sy).setAngle(f.angle);
+   pet.setFrame('mascot-'+r.frame).setPosition(133,435-r.lift).setScale(petScale*r.sx,petScale*r.sy);
+   rabbitShadow.setScale(1-r.lift/140,1).setAlpha(.22-r.lift/300);
+  };
+  updateGarden();if(!this.reduce)this.time.addEvent({delay:33,loop:true,callback:updateGarden});
+  flower.on('pointerup',()=>{flowerTap=this.time.now-started;this.burst(350,300);this.hear()});
+  pet.on('pointerup',()=>{rabbitTap=this.time.now-started;this.burst(133,407);this.hear()});
   this.flowerRewardCard(350,573,label,ch,result);
   this.btn(350,677,470,77,nextLabel,next,0x4e9c69,'#fff',32);
   this.burst(350,300);this.hear();
