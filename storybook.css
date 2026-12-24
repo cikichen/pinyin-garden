@@ -1,0 +1,17 @@
+/* Clay toy / storybook finish, while retaining the tested responsive game shell. */
+body.arcadeActive{background:radial-gradient(ellipse at 5% 8%,#fff7cc 0%,transparent 48%),radial-gradient(ellipse at 93% 100%,#bee0cd 0%,transparent 45%),linear-gradient(145deg,#e7f3d8,#e4f4ec)}
+body.arcadeActive .phaserWrap{background:#fff9e6;border-color:#e7cfa1;box-shadow:0 5px 0 #dbc296,0 18px 46px #7c8e6233;border-radius:24px}
+#phaserArcade{border:3px solid #e5ce9d;box-shadow:0 4px 0 #d7be86,0 9px 24px #52724e22;background:#d4eccc}
+.phaserFoot{background:#f6f1dc;border-color:#e5d6aa;box-shadow:inset 0 2px 0 #fff}
+.coachMascot img{display:block;width:100%;height:100%;object-fit:contain;animation:coachBob 3.2s ease-in-out infinite}
+.arcadeWorldBadge{background:#e8f1d9;border:1px solid #d6e2bd}
+.arcadeWorldBadge img{width:140px;height:112px;object-fit:contain;filter:drop-shadow(0 5px 4px #475c3b22)}
+.coachHeader b{color:#315747}.coachHeader small{color:#536d53}.phaserFoot p#engineStatus{color:#315747;border-color:#e3d8b4;background:#fffcf0}
+.gameBack,.phaserFull,.arcadeAction{background:linear-gradient(#fffdf0,#e6f2da);border-color:#bbd3a7;box-shadow:0 3px 0 #a9c294,inset 0 1px 0 #fff}.arcadeAction.resetAction{background:linear-gradient(#fbf6ff,#eee2f6);color:#755c96;border-color:#d8c0e5}
+.phaserStar{background:linear-gradient(#fff6c7,#ffe4a7);border-color:#e4bc69;box-shadow:inset 0 1px 0 #fff6c2}
+.phaserGameTitle>b{color:#244c3d}.star,.logo{box-shadow:0 3px 0 #d0b87566}
+@media(max-width:600px) and (orientation:portrait){body.arcadeActive .phaserWrap{border-radius:19px}#phaserArcade{border-width:2px}.arcadeWorldBadge img{height:90px}}
+@media(orientation:landscape) and (max-height:540px){body.arcadeActive .phaserWrap{border-radius:15px}#phaserArcade{border-width:2px}}
+@media(prefers-reduced-motion:reduce){.coachMascot img{animation:none}}
+.coachMascot{border:0;padding:0;background:transparent;cursor:pointer;touch-action:manipulation}
+.coachMascot:focus-visible{outline:3px solid #67a989;outline-offset:2px;border-radius:10px}

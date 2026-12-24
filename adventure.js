@@ -42,7 +42,7 @@ function forgeDraw(){
  document.querySelectorAll('[data-candidate]').forEach(b=>b.onclick=()=>{const x=candidates[Number(b.dataset.candidate)];if(remember(x[0],r[2],x[1]))toast('收集新宝物！⭐');advSpeak(x[0]);confetti($('#forgeScene'))});
 }
 function magicMenu(){
- app.innerHTML=advHeader('💎 拼音寻宝洞','')+`<section class="mistCave whitePanel"><div class="caveGem illustratedGem">${art("gem")}</div><h1>帮小龟打开宝箱</h1><p>每拼对一个字，就得到一颗宝石。<br>收集 5 颗宝石，开启宝箱！</p><div class="magicModes"><button class="gameMode" id="magicListen"><span>👂</span><div><b>听音造字</b><small>听读音，拼出汉字</small></div><strong>探险</strong></button><button class="gameMode" id="magicWord"><span>🖼️</span><div><b>汉字拼音</b><small>看图片和汉字，反向拼读音</small></div><strong>探险</strong></button></div><button class="guideBtn long" id="guideMagic">🔊 听玩法</button></section>`;mapBack();$('#magicListen').onclick=()=>magicStart('listen');$('#magicWord').onclick=()=>magicStart('word');$('#guideMagic').onclick=()=>tutorial('magic')
+ app.innerHTML=advHeader('💎 拼音寻宝洞','')+`<section class="mistCave whitePanel"><div class="caveGem illustratedGem">${art("gem")}</div><h1>帮小兔打开宝箱</h1><p>每拼对一个字，就得到一颗宝石。<br>收集 5 颗宝石，开启宝箱！</p><div class="magicModes"><button class="gameMode" id="magicListen"><span>👂</span><div><b>听音造字</b><small>听读音，拼出汉字</small></div><strong>探险</strong></button><button class="gameMode" id="magicWord"><span>🖼️</span><div><b>汉字拼音</b><small>看图片和汉字，反向拼读音</small></div><strong>探险</strong></button></div><button class="guideBtn long" id="guideMagic">🔊 听玩法</button></section>`;mapBack();$('#magicListen').onclick=()=>magicStart('listen');$('#magicWord').onclick=()=>magicStart('word');$('#guideMagic').onclick=()=>tutorial('magic')
 }
 function magicStart(mode){
  stopAudio();closePlayground();const easy=FORGE.filter(x=>x[1].length<=3&&x[0].length<=2&&x[3]!=='皮'&&x[3]!=='太');magicGame={mode,items:shuffled(easy).slice(0,5),n:0,stage:0,opts:[],locked:false,miss:false,first:0};magicRound(true)
@@ -56,7 +56,7 @@ function magicRound(fresh){
  mapBack();$('#magicGuide').onclick=()=>tutorial('magic');$('#magicHear').onclick=()=>advSpeak(r[3]);if(fresh)advSpeak(r[3]);
  document.querySelectorAll('[data-magic]').forEach(b=>b.onclick=()=>{
   if(gs.locked)return;
-  if(b.dataset.magic!==r[key]){gs.miss=true;b.classList.add('notThis');b.disabled=true;$('#magicMessage').textContent='再听听，小龟相信你！';advSpeak(r[3]);return}
+  if(b.dataset.magic!==r[key]){gs.miss=true;b.classList.add('notThis');b.disabled=true;$('#magicMessage').textContent='再听听，小兔相信你！';advSpeak(r[3]);return}
   gs.locked=true;b.classList.add('thisOne');document.querySelectorAll('[data-magic]').forEach(x=>x.disabled=true);
   if(gs.stage===0){$('#magicMessage').textContent='太棒啦！声母找到了。';funTimer=setTimeout(()=>{if(magicGame===gs){gs.stage=1;magicRound(true)}},550)}
   else{
