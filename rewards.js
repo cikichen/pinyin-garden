@@ -26,9 +26,15 @@ const TROPHIES=[
  ['🌟','词语收藏家','收集 15 件汉字或词语',()=>Object.keys(state.treasures).length>=15],
  ['👑','拼音小博士','认识全部 79 张学习卡',()=>learned()===total]
 ];
-function initRewards(v){ const o=v&&typeof v==='object'?v:{};return {levels:Object.fromEntries(Object.entries(o.levels||{}).filter(([k,n])=>typeof k==='string'&&[1,2,3].includes(n))),garden:Object.fromEntries(Object.entries(o.garden||{}).filter(([k,n])=>/^(vowel|initial|final):\d+$/.test(k)&&n===true)),pins:Array.isArray(o.pins)?[...new Set(o.pins.filter(x=>STICKERS.some(s=>s[0]===x)))].slice(0,6):[],announced:Array.isArray(o.announced)?o.announced.filter(x=>STICKERS.some(s=>s[0]===x)):[],announcedTrophies:Array.isArray(o.announcedTrophies)?o.announcedTrophies.filter(x=>TROPHIES.some(t=>t[1]===x)):[]}; }
+function initRewards(v){ const o=v&&typeof v==='object'?v:{};return {levels:Object.fromEntries(Object.entries(o.levels||{}).filter(([k,n])=>typeof k==='string'&&[1,2,3].includes(n))),garden:Object.fromEntries(Object.entries(o.garden||{}).filter(([k,n])=>/^(vowel|initial|final|tones|whole|blend):\d+$/.test(k)&&n===true)),pins:Array.isArray(o.pins)?[...new Set(o.pins.filter(x=>STICKERS.some(s=>s[0]===x)))].slice(0,6):[],announced:Array.isArray(o.announced)?o.announced.filter(x=>STICKERS.some(s=>s[0]===x)):[],announcedTrophies:Array.isArray(o.announcedTrophies)?o.announcedTrophies.filter(x=>TROPHIES.some(t=>t[1]===x)):[]}; }
 function hasResult(prefix){return Object.keys(state.reward.levels).some(k=>k.startsWith(prefix))}
 function flowerCount(group){return Object.keys(state.reward.garden).filter(k=>!group||k.startsWith(group+':')).length}
+function growReward(g,i,{repeatStar=false}={}){
+ const key=g.id+':'+i, fresh=!state.reward.garden[key], stars=fresh||repeatStar?1:0;
+ state.reward.garden[key]=true;state.seen[key]=true;
+ if(stars)awardFun(stars);else save();rewardMoment();
+ return {fresh,stars,count:flowerCount()};
+}
 function unlockedStickers(){return STICKERS.filter(s=>s[4]())}
 function unlockedTrophies(){return TROPHIES.filter(t=>t[3]())}
 function bestCount(){return Object.values(state.reward.levels).reduce((a,b)=>a+b,0)}

@@ -101,10 +101,12 @@ Object.assign(PinyinScene.prototype,{
    this.lock=true;tiles.forEach(t=>t.destroy());const seed=this.image(350,405,'seed',75,68);this.burst(350,408);this.setStatus('种对了！请点水壶浇水。');
    let watering=false;const jug=this.image(570,435,'can',140,130).setFlipX(true).setInteractive({useHandCursor:true});const pour=()=>{if(watering)return;watering=true;water.zone.disableInteractive();jug.disableInteractive();jug.setPosition(493,345).setAngle(-48);const can=jug;const a=-48*Math.PI/180,dx=-jug.displayWidth*.43,dy=-jug.displayHeight*.32,spoutX=jug.x+dx*Math.cos(a)-dy*Math.sin(a),spoutY=jug.y+dx*Math.sin(a)+dy*Math.cos(a);for(let j=0;j<11;j++){const d=this.add.ellipse(spoutX+(j%3-1)*5,spoutY+4,9,19,0x6acded);this.tweens.add({targets:d,x:347+j%4*11,y:407,alpha:0,duration:this.reduce?20:440,delay:this.reduce?0:j*35,onComplete:()=>d.destroy()})}
     this.wait(550,()=>{
-     can.destroy();seed.destroy();const f=this.image(350,374,'flower'+this.guideIndex%6,160,192);if(!this.reduce){const sx=f.scaleX,sy=f.scaleY;f.setScale(0.04);this.tweens.add({targets:f,scaleX:sx,scaleY:sy,duration:500,ease:'Back.easeOut'})}
+     can.destroy();seed.destroy();water.box.destroy();water.zone.destroy();const f=this.image(350,374,'flower'+this.guideIndex%6,160,192);if(!this.reduce){const sx=f.scaleX,sy=f.scaleY;f.setScale(0.04);this.tweens.add({targets:f,scaleX:sx,scaleY:sy,duration:500,ease:'Back.easeOut'})}
      this.burst(350,330);this.hear();const last=this.guideIndex+1>=end-start;
-     if(!this.guideReplay){state.seen[g.id+':'+n]=true;if(['vowel','initial','final'].includes(g.id))state.reward.garden[g.id+':'+n]=true;state.guide={step:this.guideStep,item:this.guideIndex+1};awardFun();rewardMoment()}
-     this.setStatus('成功开花！ '+label+' · '+ex.ch+'  ⭐');
+     if(!this.guideReplay)state.guide={step:this.guideStep,item:this.guideIndex+1};
+     const result=growReward(g,n);
+     this.flowerRewardCard(350,563,label,ex.ch,result);
+     this.setStatus('成功开花！ '+label+' · '+ex.ch+' · '+(result.fresh?'新花已收藏，获得1颗星星':'复习成功，花朵已收藏'));
      this.btn(350,665,485,92,last?'听音挑战  →':'下一颗种子  →',()=>{if(last){this.guideReviewIndex=0;this.guideReview()}else{this.guideIndex++;this.guideTeach()}},0x4e9c69,'#fff',34);
     })
    };const water=this.btn(350,665,485,92,'💧 给小花浇水',pour,0x5c9bc2,'#fff',35);this.draggable(jug,(p)=>{if(this.inRect(p.x,p.y,350,432,325,255)){pour();return true}this.setStatus('把水壶拖到花盆，或者点浇水按钮。');return false},pour)
