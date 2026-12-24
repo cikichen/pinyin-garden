@@ -1,0 +1,96 @@
+'use strict';
+/* The map, classroom, collection, mode pickers and music stage are all game-engine scenes. */
+const HUB_MODES=['guide','guidestep','hub','classroom','learn','quizselect','quiz','gardenselect','magicselect','bubbleselect','album','treasures','songselect','songplay','progress','result'];
+Object.assign(ARCADE_TITLES,{guide:'小龟学拼音',guidestep:'跟着小龟学',hub:'拼音冒险岛',classroom:'拼音课堂',learn:'拼音课堂',quizselect:'听音挑战',quiz:'听音挑战',gardenselect:'字母花园',magicselect:'宝石矿洞',bubbleselect:'泡泡潜水',album:'奖励城堡',treasures:'宝物收藏',songselect:'儿歌剧场',songplay:'儿歌剧场',progress:'学习地图',result:'冒险成功'});
+Object.assign(PinyinScene.prototype,{
+ emojiKey(v){return Array.from(String(v||'')).filter(c=>c.codePointAt(0)!==0xfe0f).map(c=>c.codePointAt(0).toString(16)).join('-')},
+ icon(x,y,v,size=60){const key=this.emojiKey(v);if(this.textures.exists('emoji')&&this.textures.get('emoji').has(key))return this.add.image(x,y,'emoji',key).setDisplaySize(size,size);return this.text(x,y,v||'✧',size)},
+ go(mode,opts={}){launchPhaser(mode,opts)},
+ hubStart(){
+  if(this.mode==='guide')return this.guideHome();
+  if(this.mode==='guidestep')return this.guideEnter();
+  if(this.mode==='hub')return this.hubMap();
+  if(this.mode==='classroom'||this.mode==='quizselect')return this.classMenu(this.mode==='quizselect');
+  if(this.mode==='learn')return this.lesson(this.options.g,this.options.i||0);
+  if(this.mode==='quiz'){this.g=this.options.g;this.items=shuffled(this.g.items.map((_,i)=>i)).slice(0,5);return this.quizRound()}
+  if(this.mode==='gardenselect')return this.gardenSelect();
+  if(this.mode==='magicselect'||this.mode==='bubbleselect')return this.modeSelect(this.mode);
+  if(this.mode==='album'||this.mode==='treasures'||this.mode==='progress')return this.albumScene(this.mode==='treasures'?'words':this.mode==='progress'?'progress':'stickers');
+  if(this.mode==='songselect')return this.songSelect();
+  if(this.mode==='songplay')return this.songPlay(this.options.song)
+ },
+ hubBackground(kind='garden'){
+  this.bg(kind);
+  // CC0 Kenney grass, jewels, and sparkle sprites complement our original map art.
+  if(this.textures.exists('kenneyGrass')){for(const [x,y] of [[26,580],[672,565]])this.image(x,y,'kenneyGrass',52,52).setAlpha(.7)}
+ },
+ hubCard(x,y,w,h,{artKey,emoji,title,desc='',fill=0xfffae7,stroke=0xc6dbaf,onClick,badge='',titleSize=28}){
+  const box=this.rect(x,y,w,h,fill,stroke,20);
+  const icon=artKey?this.image(x-w/2+55,y,artKey,93,86):this.icon(x-w/2+55,y,emoji,70);
+  const label=this.text(x-w/2+106,y-(desc?13:0),title,titleSize,'#355a4d',{align:'left',wordWrap:{width:w-124}}).setOrigin(0,.5);
+  if(desc)this.text(x-w/2+106,y+22,desc,20,'#607b66',{align:'left',wordWrap:{width:w-120}}).setOrigin(0,.5);
+  if(badge)this.text(x+w/2-16,y-h/2+15,badge,18,'#a66d30').setOrigin(1,0);
+  const z=this.add.zone(x,y,w,h).setInteractive({useHandCursor:true});z.on('pointerover',()=>{if(!this.reduce)this.tweens.add({targets:icon,scaleX:icon.scaleX*1.06,scaleY:icon.scaleY*1.06,duration:100,yoyo:true})});z.on('pointerdown',()=>{box.y=4;icon.y=y+3});z.on('pointerup',()=>{box.y=0;icon.y=y;onClick?.()});z.on('pointerout',()=>{box.y=0;icon.y=y});return z
+ },
+ hubMap(){
+  this.clear();this.cameras.main.setBackgroundColor(0xb6dfe4);this.image(350,379,'worldmap',700,760);
+  this.rect(350,56,590,84,0xfff8dd,0xc9d9a9,24);this.text(350,43,'拼音冒险岛',42,'#365e49');this.text(350,78,'点岛屿，小龟会带你去！',21,'#63836d');
+  const positions=[['gardenselect','garden','字母花园',115,186,flowerCount()+'/47 朵'],['forge','forge','造字魔法屋',350,163,'造字配方'],['magicselect','cave','寻宝矿洞',585,186,'双拼音锁'],['bubbleselect','bubble','泡泡湖',115,372,'抓移动泡泡'],['album','castle','奖励城堡',350,350,unlockedStickers().length+'/'+STICKERS.length+'贴纸'],['train','train','词语火车',585,372,'装货发车'],['pair','pair','彩绳森林',193,552,'拖绳连线'],['songselect','song','儿歌剧场',505,552,'跟唱拍手']];
+  for(const [mode,artKey,title,x,y,desc] of positions){
+   this.add.ellipse(x,y+43,151,43,0x789b7a,.36);
+   const icon=this.image(x,y-13,artKey,145,115);this.rect(x,y+60,172,59,0xfffae5,0xe3cc91,13);this.text(x,y+51,title,25,'#385f4a');this.text(x,y+77,desc,19,'#698153');
+   const z=this.add.zone(x,y+15,183,143).setInteractive({useHandCursor:true});z.on('pointerup',()=>{if(this.lock)return;this.lock=true;this.tweens.add({targets:icon,angle:0,y:y-26,duration:180,yoyo:true,ease:'Sine.easeOut'});const pet=this.hubPet;this.tweens.add({targets:pet,x:x+(x>350?-70:70),y:y+19,duration:this.reduce?1:460,ease:'Sine.easeInOut',onComplete:()=>this.go(mode)})});
+   if(!this.reduce)this.tweens.add({targets:icon,y:y-18,duration:1700+Math.random()*700,yoyo:true,repeat:-1,ease:'Sine.easeInOut',delay:Math.random()*800})
+  }
+  this.hubPet=this.image(350,470,'turtle',78,67).setDepth(12);this.btn(160,698,270,75,'从零学拼音',()=>this.go('guide'),0x5aa477,'#fff',30);this.btn(540,698,270,75,'听音闯关 →',()=>this.go('quizselect'),0x91a3cc,'#fff',30);
+  this.setStatus('跟着小龟探索地图：六种游戏、儿歌和收藏册！');if($('#engineProgress'))$('#engineProgress').textContent='欢迎回来';
+ },
+ modeSelect(mode){this.clear();this.hubBackground(mode==='magicselect'?'magic':'bubble');this.heading(mode==='magicselect'?'宝石矿洞':'泡泡潜水','选择适合自己的玩法');this.image(350,238,mode==='magicselect'?'cave':'bubble',250,210);if(mode==='magicselect'){this.hubCard(350,425,580,105,{artKey:'gem',title:'听音找钥匙',desc:'听声音，拼出正确读音',onClick:()=>this.go('magic',{mode:'listen'})});this.hubCard(350,555,580,105,{artKey:'cave',title:'看字找钥匙',desc:'看字和图，找到声母与韵母',onClick:()=>this.go('magic',{mode:'word'})})}else [groups[0],groups[1],groups[3]].forEach((g,i)=>this.hubCard(350,385+i*111,580,94,{emoji:g.icon,title:g.title,desc:'听例字，抓泡泡',onClick:()=>this.go('bubble',{g})}));this.setStatus('每关都可以反复玩，不限时间。')},
+ classMenu(quiz=false){this.clear();this.hubBackground('garden');this.heading(quiz?'听音闯关':'拼音课堂',quiz?'听声音，选拼音，收集星星':'点读、跟读，学习 79 张拼音卡');all.forEach((g,i)=>this.hubCard(350,177+i*86,610,74,{emoji:g.icon,title:g.title,desc:quiz?Math.min(5,g.items.length)+' 道题':count(g)+' / '+g.items.length+' 已学习',titleSize:25,onClick:()=>this.go(quiz?'quiz':'learn',{g,i:Math.max(0,g.items.findIndex((_,j)=>!seen(g,j)))})}));this.btn(350,715,300,58,quiz?'回拼音课堂':'听音闯关 →',()=>this.go(quiz?'classroom':'quizselect'),0x91a3cc);this.setStatus('每天学一点，点一点、读一读就会了。')},
+ lesson(g,i){this.clear();this.hubBackground('garden');this.progress(g.items.length>6?Math.min(5,Math.floor(i*6/g.items.length)):i,Math.min(g.items.length,6));this.heading(g.title,'第 '+(i+1)+' / '+g.items.length+' 张');const a=g.items[i],tone=g.id==='tones',blend=g.id==='blend',label=tone?a[0]:blend?a[2]:a[0],py=tone?a[1]:blend?a[2]:a[1],ch=tone?a[2]:blend?a[3]:a[2],em=tone?a[3]:blend?a[4]:a[3];this.audioTarget=ch;
+  this.rect(350,315,570,340,0xfffbeb,0xd4dca9,24);if(blend){this.letter(170,222,a[0],63);this.text(265,222,'＋',35);this.letter(350,222,a[1],63);this.text(440,222,'＝',35);this.letter(523,222,a[2],56)}else this.letter(350,233,label,110,'#438453');
+  this.icon(265,379,em,90);this.letter(403,357,py,42,'#51945d');this.text(403,422,ch,60,'#3e604f');
+  if(tone){const gph=this.add.graphics();gph.lineStyle(2,0x9db79b);for(let j=0;j<3;j++)gph.lineBetween(510,334+j*29,598,334+j*29);gph.lineStyle(5,0x7fbd8b);const p=[[334,334],[392,334],[334,392],[334,392]][i%4];if(i===2){gph.lineBetween(513,334,548,392);gph.lineBetween(548,392,595,334)}else gph.lineBetween(510,p[0],598,p[1]);}
+  const hint=tone?a[4]:blend?'声母、韵母连起来读':a[4]||'听例字，找出里面的拼音';this.text(350,513,hint,25,'#61815d',{wordWrap:{width:600}});
+  const listen=()=>speak(ch,null,()=>{if(!seen(g,i)){state.seen[g.id+':'+i]=true;awardFun();rewardMoment();if($('#gameStarCount'))$('#gameStarCount').textContent=state.stars;this.burst(349,409);this.setStatus('学会一张卡，获得一颗星星！');if($('#engineProgress'))$('#engineProgress').textContent=count(g)+' / '+g.items.length+' 已读'}});this.hearOverride=listen;
+  this.btn(350,578,315,77,'🔊 听一听 · 跟读',listen,0x58a575,'#fff',28);this.btn(155,684,242,69,'‹ 上一张',()=>this.lesson(g,Math.max(0,i-1)),0x96aeb2,'#fff',26);this.btn(545,684,242,69,i===g.items.length-1?'去闯关 →':'下一张 ›',()=>i===g.items.length-1?this.go('quiz',{g}):this.lesson(g,i+1));this.setStatus(seen(g,i)?'这张已经学过，继续复习。':'点击听音，认识今天的新拼音。');if($('#engineProgress'))$('#engineProgress').textContent=count(g)+' / '+g.items.length+' 已读'
+ },
+ quizRound(){if(this.round>=this.items.length)return this.finish('quiz:'+this.g.id,this.items.length,'完成听音挑战，真棒！');this.clear();this.hubBackground('pair');this.progress(this.round,this.items.length);this.heading('听音找拼音',this.g.title);this.miss=false;const n=this.items[this.round],a=this.g.items[n],g=this.g,ch=g.id==='blend'?a[3]:a[2];this.audioTarget=ch;this.image(350,280,'turtle',175,140);this.btn(350,407,285,80,'🔊 播放声音',()=>this.hear());const list=shuffled([n,...shuffled(g.items.map((_,j)=>j).filter(j=>j!==n)).slice(0,3)]);list.forEach((v,j)=>{const label=g.id==='blend'?g.items[v][2]:g.items[v][0];const b=this.tile(label,180+(j%2)*340,525+Math.floor(j/2)*107,282,94);b.on('pointerup',()=>{if(this.lock)return;if(v===n){this.lock=true;if(!this.miss)this.first++;awardFun();this.burst(b.x,b.y);this.hear();this.setStatus('答对啦！+1 星');this.wait(790,()=>{this.round++;this.quizRound()})}else{this.reject(b);b.disableInteractive();b.setAlpha(.45);this.hear()}})});this.setStatus('点击声音按钮，再选正确拼音。');this.hear()},
+ gardenSelect(){this.clear();this.hubBackground('garden');this.heading('字母花园','选择一块花圃，认识拼音种子');const sets=[groups[0],groups[2],groups[1]];let y=172;
+  sets.forEach((g)=>{this.rect(350,y+15,630,62,0xdbedc9,0xb7d5aa,16);this.icon(65,y+15,g.icon,45);this.text(110,y+15,g.title,27,'#456b47',{align:'left'}).setOrigin(0,.5);this.text(575,y+15,flowerCount(g.id)+'/'+g.items.length,22,'#6a814c');y+=79;const packs=Math.ceil(g.items.length/6);for(let n=0;n<packs;n++){const start=n*6,end=Math.min(start+6,g.items.length),completed=g.items.slice(start,end).filter((_,i)=>state.reward.garden[g.id+':'+(start+i)]).length;const x=350+(n-(packs-1)/2)*157;this.rect(x,y,144,82,0xfff8e6,0xd8bf8c,15);this.text(x,y-15,'花圃 '+(n+1),24,'#61784c');this.text(x,y+15,completed+'/'+(end-start)+' 朵',20,'#807341');const z=this.add.zone(x,y,144,82).setInteractive({useHandCursor:true});z.on('pointerup',()=>this.go('garden',{g,pack:n}))}y+=100});this.setStatus('每次学习一小组，种出你的拼音花园。')},
+ albumScene(tab='stickers',page=0){
+  this.clear();this.hubBackground('forge');this.heading('奖励城堡','收集贴纸和奖杯，装饰你的收藏');
+  const tabs=[['stickers','贴纸'],['trophies','奖杯'],['words','宝物'],['progress','进度']];
+  tabs.forEach(([key,label],i)=>this.btn(88+i*175,155,160,61,label,()=>this.albumScene(key,0),key===tab?0x5aa477:0x9b88bf,'#fff',25));
+  if(tab==='stickers'){
+   const have=unlockedStickers(),pins=state.reward.pins.filter(id=>have.some(s=>s[0]===id));this.rect(350,245,642,100,0xffeac0,0xd6b67d,20);
+   for(let i=0;i<6;i++){const x=350+(i-2.5)*99;this.rect(x,245,85,75,0xfff8e6,0xdbca9d,13);const sticker=have.find(s=>s[0]===pins[i]);if(sticker){this.icon(x,245,sticker[1],61);const z=this.add.zone(x,245,85,75).setInteractive({useHandCursor:true});z.on('pointerup',()=>{state.reward.pins=pins.filter(v=>v!==sticker[0]);save();this.albumScene('stickers',page)})}else this.text(x,245,'✧',35,'#ceba91')}
+   const list=STICKERS.slice(page*8,page*8+8);list.forEach((s,j)=>{const x=91+(j%4)*172,y=396+Math.floor(j/4)*151,ok=have.includes(s);this.rect(x,y,154,132,ok?0xfff4cc:0xe9eae1,ok?0xe4c98b:0xcbd3c5,17);this.icon(x,y-23,ok?s[1]:'🔒',64);this.text(x,y+33,s[2],22,'#62734e',{wordWrap:{width:145}});if(pins.includes(s[0]))this.text(x+51,y-47,'✓',24,'#408355');const z=this.add.zone(x,y,154,132).setInteractive({useHandCursor:true});z.on('pointerup',()=>{if(!ok)return this.setStatus(s[3]);if(pins.includes(s[0]))state.reward.pins=pins.filter(v=>v!==s[0]);else{if(pins.length>=6)return this.setStatus('封面已经贴满啦，先取下一张。');state.reward.pins=[...pins,s[0]]}save();this.albumScene('stickers',page);this.burst(x,y-23)})});
+   this.albumPager(page,Math.ceil(STICKERS.length/8),p=>this.albumScene('stickers',p));this.setStatus('点击已获得贴纸来装饰封面；点击锁定贴纸查看条件。');if($('#engineProgress'))$('#engineProgress').textContent=have.length+' / '+STICKERS.length+' 贴纸';
+  }else if(tab==='trophies'){
+   TROPHIES.forEach((t,j)=>{const x=135+(j%3)*215,y=313+Math.floor(j/3)*225,ok=t[3]();this.rect(x,y,192,192,ok?0xffe9b4:0xecece3,ok?0xe4c176:0xc9d2c6,20);if(ok)this.image(x,y-28,'trophy',103,95);else this.icon(x,y-28,'🔒',72);this.text(x,y+51,t[1],23,'#62734e',{wordWrap:{width:180}});const z=this.add.zone(x,y,192,192).setInteractive({useHandCursor:true});z.on('pointerup',()=>this.setStatus((ok?'已获得：':'解锁条件：')+t[2]));if(ok&&!this.reduce)this.tweens.add({targets:this.add.star(x+54,y-64,4,3,10,0xffdc74,.85),alpha:.25,duration:1600,yoyo:true,repeat:-1})});
+   this.setStatus('点击奖杯，查看如何获得它。');if($('#engineProgress'))$('#engineProgress').textContent=unlockedTrophies().length+' / '+TROPHIES.length+' 奖杯'
+  }else if(tab==='words'){
+   const entries=Object.values(state.treasures).filter(v=>v&&typeof v.text==='string'&&typeof v.py==='string');if(!entries.length){this.image(350,386,'castle',220,180);this.text(350,550,'宝箱是空的，去冒险吧！',28)}entries.slice(page*6,page*6+6).forEach((v,j)=>{const x=135+(j%3)*215,y=303+Math.floor(j/3)*190;this.rect(x,y,190,165,0xfff8e0,0xdcc58e,18);this.icon(x,y-42,v.icon,58);this.letter(x,y+15,v.py,Math.min(31,Math.round(170/Math.max(2,v.py.length*.6))));this.text(x,y+54,v.text,35);this.add.zone(x,y,190,165).setInteractive({useHandCursor:true}).on('pointerup',()=>advSpeak(v.text))});this.albumPager(page,Math.ceil(entries.length/6),p=>this.albumScene('words',p));this.setStatus('点任意宝物就能听读音。');if($('#engineProgress'))$('#engineProgress').textContent=entries.length+' 件宝物'
+  }else{
+   this.rect(350,240,620,79,0xffeec6,0xe1c58b,16);this.text(350,240,'⭐ '+state.stars+' 星星  ·  已认识 '+learned()+' / '+total,31,'#8e6737');all.forEach((g,i)=>{const y=325+i*58;this.text(130,y,g.title,22,'#536e53');const b=this.add.graphics();b.fillStyle(0xe4eedc);b.fillRoundedRect(264,y-13,290,26,12);b.fillStyle(0x8bc49a);if(count(g)>0)b.fillRoundedRect(264,y-13,290*count(g)/g.items.length,26,12);this.text(600,y,count(g)+'/'+g.items.length,22,'#657958')});this.setStatus('星星和最高星级永久保存在当前浏览器。')
+  }
+ },
+ albumPager(page,pages,on){if(pages<=1)return;this.text(350,700,(page+1)+' / '+pages,24,'#806b90');if(page>0)this.btn(220,700,106,63,'‹',()=>on(page-1),0xa990c6,'#fff',34);if(page<pages-1)this.btn(480,700,106,63,'›',()=>on(page+1),0xa990c6,'#fff',34)},
+ songSelect(){this.clear();this.hubBackground('forge');this.heading('儿歌剧场','跟着小龟唱、跟着节奏拍手');this.image(350,258,'song',265,224);SONGS.forEach((song,i)=>this.hubCard(350,449+i*125,590,102,{emoji:song.icon,title:song.title,desc:song.subtitle,onClick:()=>this.go('songplay',{song})}));this.setStatus('点击一首儿歌进入舞台。')},
+ songPlay(song){this.clear();this.hubBackground('forge');this.heading(song.title,'跟着歌词一起唱');const stage=this.rect(350,310,610,330,0xffe7cb,0xcba3d5,24);this.image(350,300,'song',420,260);const mascot=this.image(350,382,'turtle',122,105);let active=false,karaoke=false,claps=0;let audio=new Audio('songs/'+song.id+'.mp3');songAudio=audio;audio.preload='auto';let last=-1;
+  const py=this.letter(350,468,'♪',53,'#704a96'),lyric=this.text(350,525,'准备好，跟着节奏来！',26,'#6a5283',{wordWrap:{width:630}}),timer=this.text(350,581,'0:00 / '+Math.floor(song.duration/60)+':'+String(song.duration%60).padStart(2,'0'),23,'#836a9b');
+  const progress=this.add.graphics();const play=this.btn(215,639,255,70,'▶ 播放',()=>{if(audio.paused){audio.play().then(()=>{active=true;play.txt.setText('Ⅱ 暂停')}).catch(()=>this.setStatus('请再点一下播放按钮'))}else{audio.pause();active=false;play.txt.setText('▶ 继续')}},0x5aa477,'#fff',27);
+  const change=this.btn(487,639,255,70,'切换纯伴奏',()=>{const t=audio.currentTime,was=!audio.paused;audio.pause();karaoke=!karaoke;audio.src='songs/'+song.id+(karaoke?'-karaoke':'')+'.mp3';audio.addEventListener('loadedmetadata',()=>{if(songAudio!==audio)return;audio.currentTime=Math.min(t,audio.duration-.05);if(was)audio.play().catch(()=>{})},{once:true});audio.load();change.txt.setText(karaoke?'切换演唱':'切换纯伴奏')},0xa58ac2,'#fff',24);
+  const clap=this.btn(350,714,290,63,'👏 拍手 0',()=>{claps++;clap.txt.setText('👏 拍手 '+claps);this.burst(350,384);if(!this.reduce)this.tweens.add({targets:mascot,scaleX:mascot.scaleX*1.12,scaleY:mascot.scaleY*1.12,duration:160,yoyo:true})});
+  audio.addEventListener('ended',()=>{if(songAudio!==audio)return;active=false;play.txt.setText('▶ 再唱一遍');if(!state.songsDone[song.id]){state.songsDone[song.id]=true;awardFun();rewardMoment()}this.setStatus('唱得真棒！');this.burst(350,385)});
+  this.time.addEvent({delay:70,loop:true,callback:()=>{if(songAudio!==audio)return;const t=audio.currentTime||0;let line=-1;for(let i=0;i<song.times.length;i++)if(t>=song.times[i])line=i;if(line!==last){last=line;const l=song.lines[line];py.setText(l?.pinyin||'♪');lyric.setText(l?.lyric||'准备好，跟着节奏来！')}timer.setText(Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0')+' / '+Math.floor(song.duration/60)+':'+String(Math.floor(song.duration%60)).padStart(2,'0'));progress.clear();progress.fillStyle(0xeadff0);progress.fillRoundedRect(73,597,554,7,4);progress.fillStyle(0xb395ce);progress.fillRoundedRect(73,597,Math.min(554,554*t/song.duration),7,4);if(!this.reduce)mascot.y=382+(audio.paused?0:Math.sin(t/song.beat*Math.PI*2)*6)}});this.setStatus('用播放键开始儿歌，点击拍手跟随节奏。');if($('#engineProgress'))$('#engineProgress').textContent='儿歌时间'
+ },
+ resultScene(rr,detail,replayMode,replayOpts){
+  this.clear();this.hubBackground('garden');this.heading('冒险成功！',detail.length<35?detail:'完成这次冒险，你真棒！');const trophy=this.image(350,226,'trophy',180,170);if(!this.reduce){trophy.setAlpha(.1);this.tweens.add({targets:trophy,alpha:1,y:213,duration:420,ease:'Back.easeOut'})}
+  for(let i=0;i<3;i++){const x=220+i*130;if(i<rr.n){const star=this.image(x,390,'star',i===1?117:98,i===1?112:91);if(!this.reduce){star.setAlpha(.1);this.tweens.add({targets:star,alpha:1,y:380,duration:400,delay:i*135,ease:'Back.easeOut'})}}else this.add.star(x,390,5,23,51,0xd5dbd2,1).setStrokeStyle(3,0xb1bdb0)}
+  this.text(350,455,rr.n===3?'闪亮三星！':rr.n===2?'进步很大！':'坚持完成，真棒！',37,'#9b6c2d');this.text(350,503,'完成 '+rr.total+' 个任务 · 最高 '+rr.best+' 星',25,'#658155');
+  if(rr.recent.length){const items=rr.recent.slice(0,3);items.forEach((s,i)=>{const x=350+(i-(items.length-1)/2)*118;this.icon(x,565,s[1],65);this.text(x,609,s[2],20,'#806737')})}else if(rr.newTrophies?.length)this.text(350,566,'新奖杯：'+rr.newTrophies[0][1],26,'#a57234');
+  this.btn(175,700,280,75,'再玩一次',()=>this.go(replayMode,replayOpts));this.btn(525,700,280,75,'收藏册 →',()=>this.go('album'),0xa18ac5,'#fff',28);if($('#engineProgress'))$('#engineProgress').textContent=rr.n+' 星 · 最高 '+rr.best;this.setStatus('恭喜你获得 '+rr.n+' 颗关卡星！奖励已保存。');this.burst(350,225)
+ }
+});
