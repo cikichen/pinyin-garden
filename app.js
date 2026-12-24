@@ -5,8 +5,8 @@ const toneGroup={id:'tones',title:'四个声调',icon:'🎵',color:'#c16f25',des
 const blendGroup={id:'blend',title:'拼读练习',icon:'🧩',color:'#397eac',desc:'声母和韵母牵手，拼出汉字',items:blends};
 const all=[groups[0],toneGroup,groups[1],groups[2],groups[3],blendGroup];
 const KEY='pinyin-garden-progress-v1';
-let state={seen:{},stars:0,quizWins:0,gameWins:0,songsDone:{},badges:{},treasures:{},reward:initRewards(null),guide:{step:0,item:0}};
-try{const v=JSON.parse(localStorage.getItem(KEY)||'{}'); if(v.seen&&typeof v.seen==='object')state.seen=v.seen;state.stars=Math.max(0,Number(v.stars)||0);state.quizWins=Math.max(0,Number(v.quizWins)||0);state.gameWins=Math.max(0,Number(v.gameWins)||0);if(v.songsDone&&typeof v.songsDone==='object')state.songsDone=v.songsDone;if(v.badges&&typeof v.badges==='object')state.badges=v.badges;if(v.treasures&&typeof v.treasures==='object')state.treasures=v.treasures;state.reward=initRewards(v.reward);if(v.guide&&Number.isInteger(v.guide.step)&&v.guide.step>=0&&Number.isInteger(v.guide.item)&&v.guide.item>=0)state.guide={step:v.guide.step,item:v.guide.item};}catch{}
+let state={seen:{},followRead:{},stars:0,quizWins:0,gameWins:0,songsDone:{},badges:{},treasures:{},reward:initRewards(null),guide:{step:0,item:0}};
+try{const v=JSON.parse(localStorage.getItem(KEY)||'{}'); if(v.seen&&typeof v.seen==='object')state.seen=v.seen;if(v.followRead&&typeof v.followRead==='object')state.followRead=v.followRead;state.stars=Math.max(0,Number(v.stars)||0);state.quizWins=Math.max(0,Number(v.quizWins)||0);state.gameWins=Math.max(0,Number(v.gameWins)||0);if(v.songsDone&&typeof v.songsDone==='object')state.songsDone=v.songsDone;if(v.badges&&typeof v.badges==='object')state.badges=v.badges;if(v.treasures&&typeof v.treasures==='object')state.treasures=v.treasures;state.reward=initRewards(v.reward);if(v.guide&&Number.isInteger(v.guide.step)&&v.guide.step>=0&&Number.isInteger(v.guide.item)&&v.guide.item>=0)state.guide={step:v.guide.step,item:v.guide.item};}catch{}
 let playing=null,tts=null,toastTimer,route={kind:'home'};
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(state))}catch{};$('#starCount').textContent=state.stars};
 save();

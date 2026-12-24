@@ -70,8 +70,9 @@ Object.assign(PinyinScene.prototype,{
    this.toyArt(183,420,'icon-sound',50,50);
   }
   this.toyArt(350,501,'hint-strip',575,82,true);
-  this.toyTitle(350,500,ex.hint,30,'#456237');
+  const followHint=this.toyTitle(350,500,ex.hint,30,'#456237');
   const hear=()=>{
+   FollowRecorder.cancel(this);
    speak(ex.ch);
    this.animateIllustration(exampleToy,ex.ch,ex.py);
    this.burst(exampleX,exampleY);
@@ -79,9 +80,10 @@ Object.assign(PinyinScene.prototype,{
    this.reactMascot('hop');this.setStatus('跟着声音读：'+ex.ch+'（'+ex.py+'）')
   };this.hearOverride=hear;
   this.add.zone(350,300,640,350).setInteractive({useHandCursor:true}).on('pointerup',hear);
-  this.btn(350,585,498,91,'🔊 听一听',hear,0x658db5,'#fff',36);
+  this.btn(183,585,315,91,'🔊 听一听',hear,0x658db5,'#fff',34);
+  this.followButton(ex,517,585,315,91,followHint);
   this.btn(350,694,516,91,'我会了，去玩  →',()=>this.guidePlay(),0x4e9c69,'#fff',34);
-  this.setStatus('点蓝色按钮听声音，再跟着读。准备好就点绿色按钮。');
+  this.setStatus('先听声音，点金色按钮跟读（可跳过），再点绿色按钮。');
  },
  guidePlay(){
   const {g,start,end,phase}=this.guideUnit,n=start+this.guideIndex,ex=guideExample(g,n),label=guideLabel(g,n);
