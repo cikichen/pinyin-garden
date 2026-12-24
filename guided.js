@@ -20,10 +20,10 @@ Object.assign(PinyinScene.prototype,{
   this.heading('小兔学拼音','零基础也能学会 · 一次学一点');
   const pet=this.image(350,222,'turtle',260,235);
   if(!this.reduce)this.tweens.add({targets:pet,y:214,duration:1700,yoyo:true,repeat:-1,ease:'Sine.easeInOut'});
-  this.rect(111,158,175,46,0xfff8df,0xe7c380,15);this.text(111,158,'点我打招呼',21,'#5c714e');this.add.zone(111,158,175,46).setInteractive({useHandCursor:true}).on('pointerup',()=>{this.reactMascot('hop',pet);this.setStatus('你好！点击绿色按钮，开始学拼音！')});this.storyImage(115,255,'props','garden-sunny-cheer',112,140);this.storyImage(589,257,'objects','object-fox',104,127);this.rect(350,354,620,104,0xfffae3,0xd5c580,22);
-  this.text(350,336,done?'所有入门关都完成啦！':GUIDE_NAMES[phase]+' · 第 '+u.unit+' 小关',34,'#365e49');
-  this.text(350,378,done?'现在可以自由探索、反复练习': '先听、跟读，再玩游戏',25,'#5d785d');
-  this.btn(350,464,620,90,done?'重新练习第一关':step||item?'继续学习  →':'开始学习  →',()=>this.go('guidestep',done?{step:0,replay:true}:{}),0x4e9c69,'#fff',39);
+  this.rect(111,158,175,46,0xfff8df,0xe7c380,15);this.text(111,158,'点我打招呼',21,'#5c714e');this.add.zone(111,158,175,46).setInteractive({useHandCursor:true}).on('pointerup',()=>{this.reactMascot('hop',pet);this.setStatus('你好！点击绿色按钮，开始学拼音！')});this.storyImage(115,255,'props','garden-sunny-cheer',112,140);this.storyImage(589,257,'objects','object-fox',104,127);this.toyArt(350,354,'plaque',633,113,true);
+  this.plaqueLabel(350,335,done?'所有入门关都完成啦！':GUIDE_NAMES[phase]+' · 第 '+u.unit+' 小关',37,'#66401f',605,'guide-unit');
+  this.plaqueLabel(350,373,done?'现在可以自由探索、反复练习': '先听、跟读，再玩游戏',27,'#654e32',580,'guide-unit-sub');
+  this.btn(350,464,620,103,done?'▶ 重新练习第一关':step||item?'▶ 继续学习':'▶ 开始学习',()=>this.go('guidestep',done?{step:0,replay:true}:{}),0x4e9c69,'#fff',39);
   const px=[60,176,292,408,524,640];
   for(let i=0;i<6;i++){
    const x=px[i],finished=done||i<phase,current=!done&&i===phase;
@@ -48,21 +48,44 @@ Object.assign(PinyinScene.prototype,{
  guideTeach(){
   const {g,start,end,phase}=this.guideUnit,n=start+this.guideIndex,a=g.items[n],ex=guideExample(g,n),label=guideLabel(g,n);
   this.clear();this.hubBackground('garden');this.progress(this.guideIndex,end-start);this.heading('①  听一听，跟着读',GUIDE_NAMES[phase]+' · '+(this.guideIndex+1)+' / '+(end-start));this.audioTarget=ex.ch;
-  this.rect(350,320,612,386,0xfffbed,0xd5d8ad,28);
-  if(g.id==='blend'){this.letter(174,212,a[0],65);this.text(263,212,'＋',40);this.letter(350,212,a[1],65);this.text(440,212,'＝',40);this.letter(528,212,a[2],55)}else this.letter(350,235,label,133,'#3c7650');
-  this.icon(239,390,ex.icon,116);this.letter(441,357,ex.py,44);this.text(441,432,ex.ch,72,'#48694e');
-  this.text(350,492,ex.hint,28,'#5b795c',{wordWrap:{width:560}});
-  if(g.id==='tones'){const lines=[[[510,167],[602,167]],[[516,203],[602,154]],[[510,154],[552,205],[602,154]],[[510,154],[602,205]]][n];const gr=this.add.graphics().lineStyle(7,0xd2a457,1);for(let i=1;i<lines.length;i++)gr.lineBetween(...lines[i-1],...lines[i])}
-  const hear=()=>{speak(ex.ch);this.burst(239,389);this.setStatus('跟着声音读：'+ex.ch+'（'+ex.py+'）')};this.hearOverride=hear;
-  this.add.zone(350,320,612,386).setInteractive({useHandCursor:true}).on('pointerup',hear);
-  this.btn(350,580,500,88,'🔊 听一听',hear,0x658db5,'#fff',36);
-  this.btn(350,694,500,85,'我会了，去玩  →',()=>this.guidePlay(),0x4e9c69,'#fff',34);
+  // A letter is a physical toy tile, not text on a website card.
+  let letterToy,exampleToy,exampleX,exampleY;
+  if(g.id==='blend'){
+   this.toyArt(107,244,'letter-board',165,174,true);this.toyArt(350,244,'letter-board',165,174,true);this.toyArt(592,244,'letter-board',165,174,true);
+   this.letter(107,244,a[0],65);this.toyTitle(228,244,'＋',42);this.letter(350,244,a[1],65);this.toyTitle(470,244,'＝',42);this.letter(592,244,a[2],56);
+   this.toyArt(350,390,'plaque-small',440,138,true);
+   exampleX=235;exampleY=390;exampleToy=this.icon(exampleX,exampleY,ex.icon,108);this.letter(445,360,ex.py,39);this.text(445,407,ex.ch,50,'#624227',{backgroundColor:'#f6e6c8'});
+   letterToy=null
+  }else{
+   letterToy=this.toyArt(183,300,'letter-board',275,275,true);
+   const labelSize=label.length>=3?86:label.length===2?109:148;
+   this.letter(183,g.id==='tones'?264:292,label,labelSize,'#306c47');
+   this.toyArt(506,303,'example-card',275,348,true);
+   exampleX=506;exampleY=255;exampleToy=this.icon(exampleX,exampleY,ex.icon,136);
+   this.letter(506,346,ex.py,45,'#477b53');this.text(506,404,ex.ch,68,'#524127');
+   if(g.id==='tones'){
+    const shapes=[[[119,344],[244,344]],[[119,369],[244,321]],[[119,321],[181,369],[244,321]],[[119,321],[244,369]]];
+    const a=shapes[n],gr=this.add.graphics().lineStyle(7,0xd99e47,1);for(let j=1;j<a.length;j++)gr.lineBetween(...a[j-1],...a[j]);
+   }
+   this.toyArt(183,420,'icon-sound',50,50);
+  }
+  this.toyArt(350,501,'hint-strip',575,82,true);
+  this.toyTitle(350,500,ex.hint,30,'#456237');
+  const hear=()=>{
+   speak(ex.ch);
+   this.burst(exampleX,exampleY);
+   if(letterToy&&!this.reduce){const sx=letterToy.scaleX,sy=letterToy.scaleY;this.tweens.add({targets:letterToy,scaleX:sx*1.06,scaleY:sy*1.06,angle:-2,duration:160,yoyo:true,ease:'Sine.easeInOut'})}
+   this.reactMascot('hop');this.setStatus('跟着声音读：'+ex.ch+'（'+ex.py+'）')
+  };this.hearOverride=hear;
+  this.add.zone(350,300,640,350).setInteractive({useHandCursor:true}).on('pointerup',hear);
+  this.btn(350,585,498,91,'🔊 听一听',hear,0x658db5,'#fff',36);
+  this.btn(350,694,516,91,'我会了，去玩  →',()=>this.guidePlay(),0x4e9c69,'#fff',34);
   this.setStatus('点蓝色按钮听声音，再跟着读。准备好就点绿色按钮。');
  },
  guidePlay(){
   const {g,start,end,phase}=this.guideUnit,n=start+this.guideIndex,ex=guideExample(g,n),label=guideLabel(g,n);
   this.clear();this.hubBackground('garden');this.progress(this.guideIndex,end-start);this.heading('②  找到拼音种子','点正确的种子，帮小兔种花');this.audioTarget=ex.ch;
-  this.rect(350,222,590,155,0xfff9e5,0xe2cb8e,20);this.icon(156,221,ex.icon,96);this.letter(352,221,label,77,'#3e7754');this.btn(559,221,125,74,'🔊 听',()=>this.hear(),0x789ab8,'#fff',26);
+  this.toyArt(350,222,'plaque-small',610,165,true);this.icon(156,221,ex.icon,96);this.letter(352,221,label,77,'#3e7754');this.btn(559,221,125,74,'🔊 听',()=>this.hear(),0x789ab8,'#fff',26);
   this.image(350,435,'pot',220,183);
   const others=shuffled(g.items.map((_,j)=>j).filter(j=>j!==n&&guideLabel(g,j)!==label));const candidates=shuffled([n,...others.slice(0,2)]);
   const opts=candidates.map(j=>guideLabel(g,j));this.setStatus('照着上面的大拼音找种子。点一下，或拖到花盆都可以。');
@@ -87,7 +110,7 @@ Object.assign(PinyinScene.prototype,{
   this.clear();this.hubBackground(reviewTheme);this.progress(idx,end-start);this.heading('③  听音找拼音','不看答案也试一试，答错没关系');this.audioTarget=ex.ch;
   const mascot=this.image(350,245,'turtle',190,158);
   if(!this.reduce)this.tweens.add({targets:mascot,y:237,duration:1000,yoyo:true,repeat:-1,ease:'Sine.easeInOut'});
-  this.rect(350,355,490,63,0xfffbe7,0xe3c987,18);const hint=this.text(350,355,'准备好了吗？',34,'#365e49');this.btn(350,438,480,92,'🔊 播放声音',()=>this.hear(),0x648eae,'#fff',34);
+  this.toyArt(350,355,'hint-strip',500,70,true);const hint=this.text(350,355,'准备好了吗？',34,'#365e49');this.btn(350,438,480,92,'🔊 播放声音',()=>this.hear(),0x648eae,'#fff',34);
   this.btn(350,544,390,84,'看一眼提示',()=>{hint.setText('提示：'+label).setColor('#3b7752');this.hear()},0xb194c5,'#fff',28);
   const choices=shuffled(Array.from({length:end-start},(_,i)=>start+i));const width=choices.length===4?150:195;
   const labels=choices.map(i=>guideLabel(g,i));const tiles=labels.map((v,i)=>{const x=350+(i-(labels.length-1)/2)*(width+12);const c=this.tile(v,x,663,width,102);c.on('pointerup',()=>{if(this.lock)return;if(v!==label){this.reject(c,'再试一次，听一听或看提示。');hint.setText('提示：'+label);this.hear();return}this.lock=true;tiles.forEach(b=>b.disableInteractive());hint.setText('答对了！'+label+' · '+ex.ch);this.burst(c.x,c.y);this.hear();this.setStatus('答对啦！准备下一个。');this.wait(1000,()=>{this.guideReviewIndex=idx+1;this.guideReview()})});return c});

@@ -15,3 +15,9 @@ body.arcadeActive .phaserWrap{background:#fff9e6;border-color:#e7cfa1;box-shadow
 @media(prefers-reduced-motion:reduce){.coachMascot img{animation:none}}
 .coachMascot{border:0;padding:0;background:transparent;cursor:pointer;touch-action:manipulation}
 .coachMascot:focus-visible{outline:3px solid #67a989;outline-offset:2px;border-radius:10px}
+
+@font-face{font-family:StoryRound;src:url("fonts/StoryRound.woff") format("woff");font-display:swap;font-style:normal;font-weight:400}
+.phaserGameTitle>b,.arcadeAction b{font-family:StoryRound,"PingFang SC",sans-serif;font-weight:400}
+.gameBack,.phaserFull,.arcadeAction{border:2px solid #d3bc87;border-radius:20px;background:linear-gradient(#fffdf2 0%,#e5f0ce 40%,#add39a 100%);box-shadow:0 5px 0 #8fa66f,0 8px 10px #48644325,inset 0 2px 0 #fff}
+.arcadeAction.resetAction{background:linear-gradient(#fffafc,#f1dbf4 45%,#d5b4df);box-shadow:0 5px 0 #b28fbd,0 8px 10px #68477126,inset 0 2px 0 #fff}
+.gameBack:active,.phaserFull:active,.arcadeAction:active{transform:translateY(3px);box-shadow:0 2px 0 #91ad79}

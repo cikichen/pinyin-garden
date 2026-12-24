@@ -11,3 +11,8 @@
 - Tiny Speck [Glitch Items 原仓库](https://github.com/tinyspeck/glitch-items) 的种子、琥珀、宝石奖杯和宝箱，原始美术为 [CC0](https://creativecommons.org/publicdomain/zero/1.0/)，采用 [ThirdPartyNinjas 的公开 PNG 转换版](https://github.com/ThirdPartyNinjas/GlitchAssets) 478902aa91b0355c798991ed97dd8e7191308f48，裁剪、缩放并打包。
 - Scratch Foundation 通用动物角色（蝴蝶、兔子、鱼、狐狸）的官方 [Sprite Library](https://github.com/scratchfoundation/scratch-gui/blob/develop/src/lib/libraries/sprites.json)，遵循 [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)；依据 [Scratch 官方许可说明](https://mitscratch.freshdesk.com/is/support/solutions/articles/4000156892-may-i-use-remix-scratch-support-materials-sprites-images-sounds-or-sample-projects-i-ve-found-on)，未使用商标角色、标志和第三方标识。将 SVG 渲染为图片并打包，派生的 friends.webp / friends.json 仍按 CC BY-SA 2.0 提供。
 - 未引入外部音轨、声音录制、原项目代码、第三方字体或 UI 文案。现有拼音音频和儿歌未更改。
+
+## V9 黏土玩具 UI
+
+- QLOBE Kids 60967634e6cc313c41a5aa8067bed9f0f616176c（CC BY 4.0，参见上述许可证）：Plant Care Captain 的 action-button、instruction-plaque、choice-card；Bean Sprout Watch 的 prompt-banner；Playdough Letter Factory 的 letter-tile；shared/assets/ui/btn-{play,sound,home,back}.png；shared/characters/{maya,leo}/portrait.png。素材做裁剪、尺寸适配、按钮中心颜色变换和贴图集合并，使游戏 UI 可按压、浮动、拖拽。
+- [ZCOOL KuaiLe](https://github.com/googlefonts/zcool-kuaile)，由项目作者按 [SIL OFL 1.1](https://github.com/googlefonts/zcool-kuaile/blob/main/OFL.txt) 发布；仅保留网页使用的字形并转换为 StoryRound.woff。完整许可见 fonts/StoryRound-OFL.txt。拼音教学字形仍使用原有字体。
