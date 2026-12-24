@@ -11,7 +11,7 @@ function gameMarkups(){return `<div class="sectionHead gameHead" id="gameIsland"
 function bindPlayground(){document.querySelectorAll('[data-play]').forEach(b=>b.onclick=()=>render(b.dataset.play));$('#goPlay').onclick=()=>render('adventure')}
 function funHeader(title,tag=''){return heading(title,tag)}
 function funResult(title,detail,replay,rr){
- closePlayground();stopAudio();app.innerHTML=funHeader('🎉 '+title,'')+`<section class="whitePanel quizpanel funResult"><h1>太棒啦！</h1><p>${detail}</p>${rewardPanel(rr)}<button class="primary" id="againFun">再玩一轮</button><div class="controls"><button id="funHome">回游戏岛</button></div></section>`;bindBack();bindRewardPanel();confetti($('.funResult'));$('#againFun').onclick=replay;$('#funHome').onclick=()=>{render();$('#gameIsland').scrollIntoView({block:'start'})}
+ closePlayground();stopAudio();app.innerHTML=funHeader('🎉 '+title,'')+`<section class="whitePanel quizpanel funResult"><h1>太棒啦！</h1><p>${detail}</p>${rewardPanel(rr)}<button class="primary" id="againFun">再玩一轮</button><div class="controls"><button id="funHome">回游戏岛</button></div></section>`;bindBack();bindRewardPanel();confetti($('.funResult'));$('#againFun').onclick=replay;$('#funHome').onclick=()=>render('adventure')
 }
 function awardFun(n=1){state.stars+=n;save()}
 function songMenu(){

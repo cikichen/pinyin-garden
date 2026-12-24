@@ -33,10 +33,8 @@ const mascot=`<svg class="mascot" viewBox="0 0 380 260" aria-hidden="true"><path
 function card(g,clickMode=false){return '<button class="lesson" style="--c:'+g.color+'" data-group="'+g.id+'"><span class="ico">'+g.icon+'</span><span class="count">'+(clickMode?Math.min(5,g.items.length)+' 题':count(g)+'/'+g.items.length)+'</span><h3>'+g.title+'</h3><p>'+g.desc+'</p>'+(clickMode?'':progress(g))+'</button>'}
 function enter(g){const next=g.items.findIndex((_,i)=>!seen(g,i));render('learn',g,Math.max(0,next))}
 function home(){
- app.innerHTML='<section class="hero"><div><span class="flag">🐢 和小龟一起学</span><h1>你好，小朋友！<br>一起学拼音吧</h1><p>和小龟一起探索拼音岛！<br>拼出汉字、开动火车、收集宝物。</p><div class="heroActions"><button id="goPlay" class="primary">开始冒险</button><button id="start" class="secondary">开始学习</button></div></div>'+mascot+'</section>'+rewardHome()+adventureHome()+gameMarkups()+'<div class="sectionHead"><h2>🌿 今天学什么？</h2><p>已点读 '+learned()+' / '+total+' 张卡片</p></div><div class="cards">'+all.map(g=>card(g)).join('')+'</div><section class="challenge"><span class="bigEmoji">🏆</span><div><h2>听音找拼音</h2><p>每轮 4–5 道题，答对就能收集星星！</p></div><button class="primary" id="goQuiz">开始闯关</button></section>';
- $('#start').onclick=()=>{const g=all.find(x=>count(x)<x.items.length)||all[0];enter(g)};
- document.querySelectorAll('[data-group]').forEach(b=>b.onclick=()=>enter(all.find(g=>g.id===b.dataset.group)));
- $('#goQuiz').onclick=()=>render('chooser');bindPlayground();bindAdventureHome();bindRewardHome();
+ app.innerHTML=worldMarkup()+rewardHome()+'<div class="sectionHead" id="gameIsland"><h2>📖 拼音课堂</h2><p>已认识 '+learned()+' / '+total+' 张卡片</p></div><div class="cards">'+all.map(g=>card(g)).join('')+'</div>';
+ bindWorld();bindRewardHome();document.querySelectorAll('[data-group]').forEach(b=>b.onclick=()=>enter(all.find(g=>g.id===b.dataset.group)));
 }
 function heading(title,tag){return '<div class="pageTop"><button class="back" id="back">⌂ 首页</button><h2>'+title+'</h2><span class="tag">'+tag+'</span></div>'}
 function bindBack(){const b=$('#back');if(b)b.onclick=()=>render()}
