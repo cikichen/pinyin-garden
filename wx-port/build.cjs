@@ -9,7 +9,7 @@ const qa=process.argv.includes('--qa');
 const conf=process.argv[3]?JSON.parse(fs.readFileSync(process.argv[3],'utf8')):{appid:'touristappid',compileType:'game',projectname:'拼音乐园统一版',libVersion:'3.18.2',setting:{es6:true,minified:true,enhance:true,urlCheck:true}};
 conf.compileType='game';conf.libVersion=conf.libVersion==='game'?'3.18.2':conf.libVersion;conf.projectname='pinyin-garden-unified';conf.packOptions={ignore:[{type:'file',value:'README.md'},{type:'folder',value:'licenses'}],include:[]};
 fs.mkdirSync(out,{recursive:true});
-for(const f of ['env.js','game.js','native-record.js'])copy(path.join(__dirname,f),path.join(out,f));
+for(const f of ['env.js','layout.js','game.js','native-record.js'])copy(path.join(__dirname,f),path.join(out,f));
 for(const f of ['bloom-motion.js','offline-pronunciation.js','voice-reference.js'])copy(path.join(root,f),path.join(out,f));
 const binding="var __env=require('./env'),window=__env.win,document=__env.doc,navigator=__env.navigator,Image=__env.Image,HTMLCanvasElement=window.HTMLCanvasElement,HTMLImageElement=window.HTMLImageElement,HTMLElement=window.HTMLElement,HTMLVideoElement=window.HTMLVideoElement,HTMLAudioElement=window.HTMLAudioElement,Audio=window.Audio,Element=window.Element,location=window.location,screen=window.screen,localStorage=window.localStorage,requestAnimationFrame=window.requestAnimationFrame,cancelAnimationFrame=window.cancelAnimationFrame,performance=window.performance,matchMedia=window.matchMedia,getComputedStyle=window.getComputedStyle,XMLHttpRequest=__env.LocalXHR;\n";
 write(path.join(out,'phaser.min.js'),binding+read('vendor/phaser.min.js'));

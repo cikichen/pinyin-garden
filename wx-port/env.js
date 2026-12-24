@@ -49,29 +49,42 @@ Object.assign(win,{document:doc,navigator:n,Image,HTMLCanvasElement:renderer.con
 html.ontouchstart=null;
 let coachImage=null;let box={x:0,y:0,w:1,h:1},hud={title:'拼音乐园',progress:'',status:'',stars:'0'},onHome=noop,onProgress=noop,back=noop,onHear=noop,onRestart=noop;
 const sx=screen.getContext('2d');
+// Pure responsive layout: keep the game large, reserve a real bottom safe area,
+ // and place the coach and controls into the remaining space instead of a fixed strip.
+const calculateLayout=require('./layout');
 function size(){
- const i=wx.getWindowInfo?wx.getWindowInfo():wx.getSystemInfoSync(),w=i.windowWidth||i.screenWidth,h=i.windowHeight||i.screenHeight,d=Math.min(2,i.pixelRatio||1),safe=i.safeArea||{top:0,bottom:h,left:0,right:w};
- const menu=wx.getMenuButtonBoundingClientRect?.(),top=Math.max(safe.top||0,menu?.bottom||0)+8,bottom=Math.max(0,h-(safe.bottom||h))+8;
- const availableW=w-12,availableH=h-top-bottom-165,scale=Math.min(availableW/700,Math.max(1,availableH)/760);
- screen.width=Math.round(w*d);screen.height=Math.round(h*d);box={x:(w-700*scale)/2,y:top+38,w:700*scale,h:760*scale,w0:w,h0:h,d,top,bottom};box.actionY=box.y+box.h+83;
+ const i=wx.getWindowInfo?wx.getWindowInfo():wx.getSystemInfoSync(),menu=wx.getMenuButtonBoundingClientRect?.();
+ box=calculateLayout(i,menu);
+ screen.width=Math.round(box.w0*box.d);screen.height=Math.round(box.h0*box.d);
 }
 function rounded(x,y,w,h,color,r=12){
  sx.fillStyle=color;sx.beginPath();sx.moveTo(x+r,y);sx.lineTo(x+w-r,y);sx.quadraticCurveTo(x+w,y,x+w,y+r);sx.lineTo(x+w,y+h-r);sx.quadraticCurveTo(x+w,y+h,x+w-r,y+h);sx.lineTo(x+r,y+h);sx.quadraticCurveTo(x,y+h,x,y+h-r);sx.lineTo(x,y+r);sx.quadraticCurveTo(x,y,x+r,y);sx.fill();
 }
 function text(s,x,y,n,color='#365841',max=999){sx.fillStyle=color;sx.font='bold '+n+'px sans-serif';sx.textAlign='center';sx.textBaseline='middle';sx.fillText(String(s),x,y,max)}
-function wrap(s,x,y,max,n,color='#365841'){let line='',lines=[];sx.font='bold '+n+'px sans-serif';for(const c of String(s)){if(line&&sx.measureText(line+c).width>max){lines.push(line);line=c}else line+=c}lines.push(line);lines.slice(0,2).forEach((v,i)=>text(v,x,y+i*(n+3),n,color,max))}
+function wrap(s,x,y,max,n,color='#365841',maxLines=3){
+ let line='',lines=[];sx.font='bold '+n+'px sans-serif';for(const c of String(s)){if(line&&sx.measureText(line+c).width>max){lines.push(line);line=c}else line+=c}lines.push(line);
+ if(lines.length===2&&lines[1].length<6){const chars=Array.from(lines.join('')),mid=Math.ceil(chars.length/2);lines=[chars.slice(0,mid).join(''),chars.slice(mid).join('')]}
+ const shown=lines.slice(0,maxLines);if(lines.length>maxLines)shown[shown.length-1]=shown[shown.length-1].slice(0,-1)+'…';
+ shown.forEach((v,i)=>text(v,x,y+(i-(shown.length-1)/2)*(n+5),n,color,max))
+}
+function button(r,label,base,shadow,fg){rounded(r.x,r.y+3,r.w,r.h-3,shadow,12);rounded(r.x,r.y,r.w,r.h-5,base,12);text(label,r.x+r.w/2,r.y+(r.h-5)/2,Math.min(16,Math.max(12,r.w/10)),fg,r.w-12)}
 function draw(){
- const b=box;if(!b.w0)return;const {w0:w,h0:h,d,x,y,w:ww,h:hh,top}=b;
- sx.setTransform(d,0,0,d,0,0);sx.fillStyle='#f1f1d8';sx.fillRect(0,0,w,h);
- rounded(x-2,y-2,ww+4,hh+4,'#dcc391',12);sx.drawImage(renderer,x,y,ww,hh);
- rounded(x,top,56,32,'#d7e7be',10);text('‹ 返回',x+28,top+16,13);
- text(hud.title,w/2,top+10,15,'#284c35',ww-130);text(hud.progress,w/2,top+26,12,'#658053',ww-130);
- rounded(x+ww-68,top,68,32,'#ffefbc',10);text('⭐ '+hud.stars,x+ww-34,top+16,14,'#7d5423');
- const yy=y+hh+6;rounded(x,yy,ww,119,'#f6f0d9',12);
- if(coachImage)try{sx.drawImage(coachImage,x+8,yy+4,30,30)}catch{}
- text('小兔伙伴',x+73,yy+18,14,'#365841',94);if(hud.notice)text(hud.notice,x+ww*.71,yy+18,12,'#8c632f',ww*.52);
- rounded(x+5,yy+36,ww-10,35,'#fffaf0',9);wrap(hud.status,w/2,yy+46,ww-20,12);
- const ay=b.actionY;rounded(x+4,ay,ww/2-7,38,'#d9e8c1',10);rounded(x+ww/2+3,ay,ww/2-7,38,'#e6d9f0',10);text('🔊 再听一遍',x+ww/4,ay+19,13);text('↻ 重新开始',x+ww*.75,ay+19,13);
+ const b=box;if(!b.w0)return;const {w0:w,h0:h,d,x,y,w:ww,h:hh,top,header,footer,hear,restart,bubble,coach}=b;
+ sx.setTransform(d,0,0,d,0,0);
+ const bg=sx.createLinearGradient(0,0,0,h);bg.addColorStop(0,'#f5edca');bg.addColorStop(.7,'#e9efcf');bg.addColorStop(1,'#cfe1b3');sx.fillStyle=bg;sx.fillRect(0,0,w,h);
+ rounded(x-2,y-2,ww+4,hh+4,'#c6a96f',12);sx.drawImage(renderer,x,y,ww,hh);
+ button(header.back,hud.backLabel||'‹ 地图','#d9edbd','#a3c287','#436a3e');
+ text(hud.title,header.cx,top+header.h*.30,15,'#284c35',header.labelW);text(hud.progress,header.cx,top+header.h*.73,12,'#658053',header.labelW);
+ button(header.stars,'⭐ '+hud.stars,'#ffefb8','#d9b66d','#7d5423');
+ rounded(footer.x,footer.y,footer.w,footer.h,'#cfb47b',15);rounded(footer.x+2,footer.y+2,footer.w-4,footer.h-4,'#fff7dc',14);
+ const avatar=coach.avatar;
+ if(coachImage)try{{const k=Math.min(avatar.w/(coachImage.width||avatar.w),avatar.h/(coachImage.height||avatar.h)),iw=(coachImage.width||avatar.w)*k,ih=(coachImage.height||avatar.h)*k;sx.drawImage(coachImage,avatar.x+(avatar.w-iw)/2,avatar.y+(avatar.h-ih)/2,iw,ih)}}catch{}
+ text('小兔伙伴',coach.titleX,coach.titleY,15,'#365841',coach.titleW);
+ if(hud.notice)text(hud.notice,footer.x+footer.w*.76,coach.titleY,12,'#8c632f',footer.w*.42);
+ rounded(bubble.x,bubble.y,bubble.w,bubble.h,'#fffdf2',12);
+ wrap(hud.status,bubble.x+bubble.w/2,bubble.y+bubble.h/2,bubble.w-18,bubble.font,'#365841',Math.max(1,Math.floor((bubble.h-6)/(bubble.font+5))));
+ button(hear,'🔊 再听一遍','#d5ebac','#a4c66e','#365841');
+ button(restart,'↻ 重新开始','#e8dcf5','#b39bcf','#694b8a');
 }
 function loading(message){size();const b=box;sx.setTransform(b.d,0,0,b.d,0,0);sx.fillStyle='#f4edce';sx.fillRect(0,0,b.w0,b.h0);text(message,b.w0/2,b.h0/2,18)}
 let active=null,headerAction=null,last=null,getInput=null;
@@ -80,7 +93,12 @@ function dispatch(type,t){const b=box,p={identifier:t.id,target:renderer,clientX
  const name={touchstart:'onTouchStart',touchmove:'onTouchMove',touchend:'onTouchEnd',touchcancel:'onTouchCancel'}[type];
  if(type==='touchstart')input.isOver=true;input[name]?.(e);
  }else renderer.dispatchEvent(e)}
-wx.onTouchStart(e=>{last=touchPoint(e);if(!last)return;const t=last,b=box;headerAction=null;if(t.y>=b.top&&t.y<b.y){if(t.x<b.x+65)headerAction=back;else if(t.x>b.x+b.w-75)headerAction=onProgress;return}if(t.y>=b.actionY&&t.y<=b.actionY+38){headerAction=t.x<b.x+b.w/2?onHear:onRestart;return}active=t.x>=b.x&&t.x<=b.x+b.w&&t.y>=b.y&&t.y<=b.y+b.h;if(active)dispatch('touchstart',t)});
+function inside(t,r){return t.x>=r.x&&t.x<=r.x+r.w&&t.y>=r.y&&t.y<=r.y+r.h}
+wx.onTouchStart(e=>{last=touchPoint(e);if(!last)return;const t=last,b=box;headerAction=null;active=false;
+ if(inside(t,b.header.back))headerAction=back;else if(inside(t,b.header.stars))headerAction=onProgress;
+ else if(inside(t,b.hear))headerAction=onHear;else if(inside(t,b.restart))headerAction=onRestart;
+ else if(inside(t,b.coach.avatar))headerAction=onHear;
+ else{active=inside(t,b);if(active)dispatch('touchstart',t)}});
 wx.onTouchMove(e=>{const t=touchPoint(e);if(!t)return;last=t;if(active)dispatch('touchmove',t)});
 wx.onTouchEnd(e=>{const t=touchPoint(e)||last;last=null;if(headerAction){const fn=headerAction;headerAction=null;fn();return}if(active&&t)dispatch('touchend',t);active=null});
 wx.onTouchCancel?.(()=>{if(active&&last)dispatch('touchcancel',last);last=null;active=null;headerAction=null});

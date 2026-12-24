@@ -40,7 +40,7 @@ const recorder=createFollowRecorder();let recorderScene=null;
 const FollowRecorder={active:s=>recorderScene===s&&recorder.active(),stop:()=>recorder.stop(),cancel:s=>{if(!s||s===recorderScene){recorder.cancel();recorderScene=null}},run(s,ch,update,done){recorderScene=s;recorder.run(ch,update,r=>{if(recorderScene===s){recorderScene=null;done(r)}})}};
 function render(kind='home',g=null,i=0){const map={home:'guide',adventure:'hub',learn:'learn',chooser:'quizselect',progress:'progress',songs:'songselect',song:'songplay',bubble:'bubbleselect',pair:'pair',forge:'forge',magic:'magicselect',train:'train',treasure:'treasures',rewards:'album',garden:'gardenselect'};launchPhaser(map[kind]||'hub',kind==='learn'?{g,i}:kind==='song'?{song:g}:{})}
 function launchPhaser(mode,opts={}){
- closePlayground();FollowRecorder.cancel();activeMode=mode;activeOpts=opts;env.hud.title=ARCADE_TITLES[mode]||'拼音乐园';env.hud.progress='准备出发';env.hud.status='正在准备游戏…';
+ closePlayground();FollowRecorder.cancel();activeMode=mode;activeOpts=opts;env.hud.title=ARCADE_TITLES[mode]||'拼音乐园';env.hud.backLabel=mode==='hub'||mode==='guidestep'?'‹ 学习':'‹ 地图';env.hud.progress='准备出发';env.hud.status='正在准备游戏…';
  let epoch=++phaserEpoch,scene=new PinyinScene(mode,opts,epoch),key=scene.sys.settings.key;
  if(!phaserGame){
   phaserGame=new Phaser.Game({type:Phaser.CANVAS,canvas:env.renderer,width:700,height:760,scale:{mode:Phaser.Scale.NONE,width:700,height:760},transparent:false,backgroundColor:'#dbeed5',banner:false,fps:{target:30,limit:30},render:{antialias:true},audio:{noAudio:true},loader:{imageLoadType:'HTMLImageElement'},input:{keyboard:false,mouse:false,touch:{target:env.renderer},activePointers:2},physics:{default:'arcade',arcade:{gravity:{x:0,y:0},debug:false}},scene});
