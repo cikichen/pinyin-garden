@@ -104,7 +104,7 @@ Object.assign(PinyinScene.prototype,{
      const last=this.guideIndex+1>=end-start;
      if(!this.guideReplay)state.guide={step:this.guideStep,item:this.guideIndex+1};
      const result=growReward(g,n);
-     this.flowerBloomScene({label,ch:ex.ch,result,round:n,completed:this.guideIndex+1,totalRounds:end-start,nextLabel:last?'听音挑战 →':'下一颗种子 →',next:()=>{if(last){this.guideReviewIndex=0;this.guideReview()}else{this.guideIndex++;this.guideTeach()}}});
+     this.flowerBloomScene({label,py:ex.py,ch:ex.ch,result,round:n,completed:this.guideIndex+1,totalRounds:end-start,nextLabel:last?'听音挑战 →':'下一颗种子 →',next:()=>{if(last){this.guideReviewIndex=0;this.guideReview()}else{this.guideIndex++;this.guideTeach()}}});
     })
    };const water=this.btn(350,665,485,92,'💧 给小花浇水',pour,0x5c9bc2,'#fff',35);this.draggable(jug,(p)=>{if(this.inRect(p.x,p.y,350,432,325,255)){pour();return true}this.setStatus('把水壶拖到花盆，或者点浇水按钮。');return false},pour)
   },{y:655,w:202,h:112,cols:3,target:p=>this.inRect(p.x,p.y,350,440,280,230)});

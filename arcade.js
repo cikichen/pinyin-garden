@@ -34,7 +34,7 @@ class PinyinScene extends Phaser.Scene{
   if(this.bubbleCollider){this.bubbleCollider.destroy();this.bubbleCollider=null}if(this.bgroup){this.bgroup.clear(true,true);this.bgroup.destroy();this.bgroup=null}this.bubbles=[];this.dragging=null;this.pairSelected=null;this.pairRight=null;this.tweens.killAll();this.time.removeAllEvents();this.children.removeAll(true);this.lock=false;this.statusText=null;this.hearOverride=null;
  }
  setStatus(s){if($('#engineStatus'))$('#engineStatus').textContent=s;if($('#gameStarCount'))$('#gameStarCount').textContent=state.stars;if(this.statusText?.active)this.statusText.setText(s);const f=$('.phaserFoot');if(f&&/成功|开花啦|抓到啦|连对啦|打开了|发现/.test(s)){f.classList.remove('goodFeedback');void f.offsetWidth;f.classList.add('goodFeedback')}}
- progress(n,total){if($('#engineProgress'))$('#engineProgress').textContent= n+' / '+total+' 关';for(let k=0;k<total;k++){const x=ARCADE_W/2+(k-(total-1)/2)*40;this.add.circle(x,16,11,k<n?0xffd05a:k===n?0xfff3ce:0xe5e9dc,1).setStrokeStyle(2,k<n?0xb98a40:0x9db99b);if(k<n)this.text(x,16,'★',15,'#9a642e')}}
+ progress(n,total){if($('#engineProgress'))$('#engineProgress').textContent= n+' / '+total+' 关';for(let k=0;k<total;k++){const x=ARCADE_W/2+(k-(total-1)/2)*40;this.add.circle(x,13,9,k<n?0xffd05a:k===n?0xfff3ce:0xe5e9dc,1).setStrokeStyle(2,k<n?0xb98a40:0x9db99b);if(k<n)this.text(x,13,'★',13,'#9a642e')}}
  text(x,y,s,size=26,color='#38584b',style={}){return this.add.text(x,y,String(s),{fontFamily:'"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif',fontSize:size+'px',fontStyle:'bold',color,align:'center',...style}).setOrigin(.5)}
  letter(x,y,s,size=39,color='#375a50'){return this.text(x,y,s,size,color,{fontFamily:'Pinyin,Arial,sans-serif'})}
  image(x,y,key,w,h=w*.83){return this.add.image(x,y,key).setDisplaySize(w,h)}
@@ -108,7 +108,7 @@ class PinyinScene extends Phaser.Scene{
     if(watering)return;watering=true;water.zone.disableInteractive();jug.disableInteractive();jug.setPosition(493,345).setAngle(-48);
     const a=-48*Math.PI/180,dx=-jug.displayWidth*.43,dy=-jug.displayHeight*.32,spoutX=jug.x+dx*Math.cos(a)-dy*Math.sin(a),spoutY=jug.y+dx*Math.sin(a)+dy*Math.cos(a);
     for(let j=0;j<11;j++){const d=this.add.ellipse(spoutX+(j%3-1)*5,spoutY+4,9,19,0x6acded);this.tweens.add({targets:d,x:347+j%4*11,y:407,alpha:0,duration:this.reduce?20:440,delay:this.reduce?0:j*35,onComplete:()=>d.destroy()})}
-    this.wait(550,()=>{const result=growReward(this.g,i,{repeatStar:true});this.flowerBloomScene({label:r[0],ch:r[2],result,round:i,completed:this.round+1,totalRounds:this.items.length,nextLabel:'下一朵花 →',next:()=>{this.round++;this.gardenLearn()}})});
+    this.wait(550,()=>{const result=growReward(this.g,i,{repeatStar:true});this.flowerBloomScene({label:r[0],py:r[1],ch:r[2],result,round:i,completed:this.round+1,totalRounds:this.items.length,nextLabel:'下一朵花 →',next:()=>{this.round++;this.gardenLearn()}})});
    };
    const water=this.btn(350,665,485,92,'💧 给小花浇水',pour,0x5c9bc2,'#fff',35);
    this.draggable(jug,p=>{if(this.inRect(p.x,p.y,350,432,325,255)){pour();return true}this.setStatus('把水壶拖到花盆，或者点浇水按钮。');return false},pour)

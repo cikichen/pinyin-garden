@@ -98,32 +98,35 @@ Object.assign(PinyinScene.prototype,{
    if($('#engineProgress'))$('#engineProgress').textContent=learned()+' / '+total+' 已认识';
   }
  },
- flowerBloomScene({label,ch,result,round,completed,totalRounds,nextLabel,next,onHear}){
+ flowerBloomScene({label,py=label,ch,result,round,completed,totalRounds,nextLabel,next,onHear}){
   this.clear();this.scenePlate(this.mode==='guidestep'?'garden-path':'garden');
   this.progress(completed,totalRounds);
-  this.heading('开花啦！',result.fresh?'你的拼音花园又多了一朵花':'这朵花已经在你的收藏里');
+  this.heading('开花啦！',result.fresh?'又收获一朵拼音花':'这朵花已经在你的收藏里');
   this.audioTarget=ch;this.hearOverride=onHear||(()=>speak(ch));this.lock=true;
-  // Separate zones: HUD 0–133, flower stage 153–503, rewards 521–617, action 639–721.
-  this.add.ellipse(350,478,260,55,0x627d40,.23);
-  this.image(350,420,'pot',208,165);
-  const flower=this.image(350,269,'flower'+round%6,190,192);
+  // One centered learning strip, one planted flower, then a distinct reward and action.
+  this.rect(350,181,590,78,0xfff6df,0xd2a671,18);
+  this.letter(137,181,label,label.length>4?35:48,'#28583f');
+  const divider=this.add.graphics();divider.lineStyle(2,0xd9bb87);divider.lineBetween(223,155,223,207);
+  if(py!==label)this.letter(305,170,py,31,'#28583f');
+  this.text(305,py!==label?198:181,ch,py!==label?29:37,'#624321');
+  this.btn(530,181,185,60,'🔊 再听',()=>this.hear(),0x648eae,'#fff',26);
+  this.add.ellipse(350,500,260,48,0x425d2b,.24);
+  this.image(350,420,'pot',228,172);
+  // Root the sprite in the soil; the root leaves cover the original seed, not the pot face.
+  const flower=this.image(350,383,'flower'+round%6,194,148).setOrigin(.5,1);
   const sx=flower.scaleX,sy=flower.scaleY;
-  if(!this.reduce){flower.setScale(.12);this.tweens.add({targets:flower,scaleX:sx,scaleY:sy,duration:460,ease:'Sine.easeOut'})}
-  this.rect(120,244,164,105,0xfff6df,0xd2a671,18);
-  this.letter(120,225,label,label.length>4?35:49,'#28583f');
-  this.text(120,271,ch,30,'#624321');
-  this.btn(577,244,156,69,'🔊 再听',()=>this.hear(),0x648eae,'#fff',26);
-  this.image(111,426,'turtle',110,107);this.reactMascot('cheer');
-  this.flowerRewardCard(350,569,label,ch,result);
+  if(!this.reduce){flower.setScale(.12);this.tweens.add({targets:flower,scaleX:sx,scaleY:sy,duration:490,ease:'Sine.easeOut'})}
+  this.image(133,435,'turtle',112,107);this.reactMascot('cheer');
+  this.flowerRewardCard(350,573,label,ch,result);
   this.btn(350,677,470,77,nextLabel,next,0x4e9c69,'#fff',32);
-  this.burst(350,254);this.hear();
+  this.burst(350,300);this.hear();
   this.setStatus('开花啦！'+label+' · '+ch+' · '+(result.stars?'获得 '+result.stars+' 颗星星':'复习成功')+'，'+(result.fresh?'新花已收藏':'花朵已收藏'));
  },
  flowerRewardCard(x,y,label,ch,result){
   this.rect(x,y,590,96,0xfff6d8,0xe1b04d,20);
   this.image(x-245,y,'star',61,61);
   this.text(x-200,y-19,(result.stars?'+ '+result.stars+' 颗星星':'复习成功')+'  ·  '+(result.fresh?'新花已收藏':'花朵已收藏'),27,'#69421b').setOrigin(0,.5);
-  this.text(x-200,y+19,label+' · '+ch+'  |  花园 '+result.count+' / '+total,24,'#335b39').setOrigin(0,.5);
+  this.text(x-200,y+19,'花园已收集 '+result.count+' / '+total+' 朵',24,'#335b39').setOrigin(0,.5);
   if(!this.reduce){const star=this.image(x-245,y,'star',50,50).setDepth(19);this.tweens.add({targets:star,y:y-82,alpha:0,scale:.55,duration:750,ease:'Cubic.easeOut',onComplete:()=>star.destroy()})}
  },
  albumPager(page,pages,on){if(pages<=1)return;this.text(350,700,(page+1)+' / '+pages,24,'#806b90');if(page>0)this.btn(220,700,106,63,'‹',()=>on(page-1),0xa990c6,'#fff',34);if(page<pages-1)this.btn(480,700,106,63,'›',()=>on(page+1),0xa990c6,'#fff',34)},
