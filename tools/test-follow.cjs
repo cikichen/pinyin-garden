@@ -9,3 +9,14 @@ console.log('deliberate mismatch accepted',falseClose,'/',pairs.length);
 assert.equal(p.classify(new Float32Array(48000),16000,'妈',bank).kind,'quiet');
 assert.equal(p.classify(Float32Array.from({length:48000},()=> (rand()-.5)*.02),16000,'妈',bank).kind,'quiet');
 assert(ok>=total*.9);assert(aug>=total*.85)
+// Simulate diagnostic PCM arrays in memory only. The gate must never reward
+// silence, stationary room noise, mains/fan hum, a brief click, or direct playback.
+const len=48000,lead=5600,opts={leadMs:350,rejectReplay:true};
+const silence=new Float32Array(len),noise=Float32Array.from({length:len},()=> (rand()-.5)*.02),
+ hum=Float32Array.from({length:len},(_,i)=>.06*Math.sin(2*Math.PI*110*i/16000)),
+ varyingHum=Float32Array.from({length:len},(_,i)=>i<lead?.005*Math.sin(2*Math.PI*100*i/16000):(.03+.025*Math.sin(i/6000))*Math.sin(2*Math.PI*100*i/16000)),
+ click=Float32Array.from({length:len},(_,i)=>i===lead+8000?.6:0);
+for(const [name,signal] of [['zero',silence],['room noise',noise],['fan hum',hum],['changing hum',varyingHum],['click',click]]){const r=p.classify(signal,16000,'阿',bank,opts);console.log(name,r.kind);assert.equal(r.kind,'quiet',name)}
+const ref=read('阿'),replayed=new Float32Array(lead+ref.length);replayed.set(ref,lead);
+const replayResult=p.classify(replayed,16000,'阿',bank,opts);console.log('direct example playback',replayResult.kind);assert.notEqual(replayResult.kind,'close');
+const changed=p.resample(ref,17100),practice=new Float32Array(lead+changed.length);practice.set(changed,lead);console.log('changed speech fixture',p.classify(practice,16000,'阿',bank,opts).kind);
