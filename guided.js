@@ -86,12 +86,16 @@ Object.assign(PinyinScene.prototype,{
  guidePlay(){
   const {g,start,end,phase}=this.guideUnit,n=start+this.guideIndex,ex=guideExample(g,n),label=guideLabel(g,n);
   this.clear();this.hubBackground('garden');this.progress(this.guideIndex,end-start);this.heading('②  找到拼音种子','点正确的种子，帮小兔种花');this.audioTarget=ex.ch;
-  this.toyArt(350,222,'plaque-small',610,165,true);const exampleToy=this.icon(156,221,ex.icon,96);this.letter(352,221,label,77,'#3e7754');this.btn(559,221,125,74,'🔊 听',()=>this.hear(),0x789ab8,'#fff',26);
+  const clue=g.id==='initial'?'找开头的声母':g.id==='final'?'找里面的韵母':g.id==='tones'?'找正确的声调':'找对应的拼音';
+  this.toyArt(350,222,'plaque-small',610,165,true);const exampleToy=this.icon(156,221,ex.icon,96);
+  // No written answer before the child selects a seed. Only audio and illustration cues.
+  this.toyTitle(352,203,'听一听',36,'#3e7754');this.toyTitle(352,245,clue,25,'#654e32');
+  this.btn(559,221,125,74,'🔊 听',()=>this.hear(),0x789ab8,'#fff',26);
   this.image(350,435,'pot',220,183);
   const others=shuffled(g.items.map((_,j)=>j).filter(j=>j!==n&&guideLabel(g,j)!==label));const candidates=shuffled([n,...others.slice(0,2)]);
-  const opts=candidates.map(j=>guideLabel(g,j));this.setStatus('照着上面的大拼音找种子。点一下，或拖到花盆都可以。');
+  const opts=candidates.map(j=>guideLabel(g,j));this.setStatus('听声音，'+clue+'。点选种子，或拖到花盆。');
   this.hearOverride=()=>{speak(ex.ch);this.animateIllustration(exampleToy,ex.ch,ex.py)};exampleToy?.setInteractive({useHandCursor:true}).on('pointerup',()=>this.hear());const tiles=this.tray(opts,(val,p,o)=>{
-   if(this.lock)return;if(val!==label){this.reject(o,'没关系，看看上面的大拼音再试。');return}
+   if(this.lock)return;if(val!==label){this.reject(o,'没关系，再听一遍，试试其他种子。');this.hear();return}
    this.lock=true;tiles.forEach(t=>t.destroy());const seed=this.image(350,405,'seed',75,68);this.burst(350,408);this.setStatus('种对了！请点水壶浇水。');
    let watering=false;const jug=this.image(570,435,'can',140,130).setInteractive({useHandCursor:true});const pour=()=>{if(watering)return;watering=true;water.zone.disableInteractive();jug.disableInteractive();jug.setPosition(507,376).setAngle(-24);const can=jug;for(let j=0;j<11;j++){const d=this.add.ellipse(430+j%3*15,384,9,19,0x6acded);this.tweens.add({targets:d,x:347+j%4*11,y:480,alpha:0,duration:this.reduce?20:440,delay:this.reduce?0:j*35,onComplete:()=>d.destroy()})}
     this.wait(550,()=>{
@@ -103,6 +107,7 @@ Object.assign(PinyinScene.prototype,{
     })
    };const water=this.btn(350,665,485,92,'💧 给小花浇水',pour,0x5c9bc2,'#fff',35);this.draggable(jug,(p)=>{if(this.inRect(p.x,p.y,350,432,325,255)){pour();return true}this.setStatus('把水壶拖到花盆，或者点浇水按钮。');return false},pour)
   },{y:655,w:202,h:112,cols:3,target:p=>this.inRect(p.x,p.y,350,440,280,230)});
+  this.hear();
  },
  guideReview(){
   const {g,start,end}=this.guideUnit,idx=this.guideReviewIndex||0,n=start+idx;
