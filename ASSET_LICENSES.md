@@ -25,3 +25,6 @@
 
 ## 游戏背景音乐
 晨光花径（garden）、小兔探险（adventure）、星星收获（reward）：为本项目重新原创编曲与合成，未使用已有音乐、伴奏或第三方采样。生成脚本 tools/compose-bgm.py 随源码提供。
+
+## 官方标准普通话试听参考（尚未集成原录音）
+[社科院汉语普通话单音节语音语料库 SCSC](https://multi.ucass.edu.cn/resources/detail/3)及[官方试听页](https://multi.ucass.edu.cn/resources/data/3/msw)，负责人李爱军，中国社会科学院语言研究所语音研究室；平台标示数据资源采用 [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hans)。本项目仅提供官网链接，暂无该语料库原始文件；不是该机构的官方项目或合作产品。当前音频来源仍见上文与 PINYIN_AUDIO_SOURCES.json。取得原音和对应标注后，仅在非商业公益范围原样使用并注明具体来源。
