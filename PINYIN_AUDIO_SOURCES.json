@@ -1,1254 +1,1834 @@
 {
-  "version": 1,
+  "version": 2,
   "files": {
     "py-f-a": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F22.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.89,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-a1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "a1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "duration": 0.86,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-f-ai": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F26.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.912,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ai1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ai1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "duration": 1.064,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-f-an": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F30.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.914,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-an1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "an1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "duration": 1.122,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-f-ang": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F32.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.901,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ang1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ang1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "duration": 0.56,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-f-ao": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F28.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.917,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ao1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ao1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "duration": 0.55,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-f-e": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F24.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.81,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-e1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "e1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "duration": 0.7,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-f-ei": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F27.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.919,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ei1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ei1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "duration": 1.054,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-f-en": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F31.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.924,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-en1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "en1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "duration": 0.59,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-f-eng": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F33.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.893,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-eng1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "eng1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "duration": 0.88,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-f-er": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F34.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.929,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-er1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "er1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "duration": 0.59,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-f-i": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F35.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.89,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-yi1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "yi1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "duration": 0.87,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-f-ie": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-ye1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ye1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.02,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-f-in": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-yin1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "yin1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.54,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-f-ing": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-ying1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ying1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.71,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-f-iu": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-you1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "you1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.86,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-f-o": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F23.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.88,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-o1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "o1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "duration": 0.42,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-f-ong": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-hong1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "hong1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "adaptation": "removed onset /x/ at 0.085s to isolate ong",
       "duration": 0.55,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-f-ong1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-hong1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "hong1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "adaptation": "removed onset /x/ at 0.085s to isolate ong",
       "duration": 0.55,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-f-ong2": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-hong2.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "hong2",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "adaptation": "removed onset /x/ at 0.050s to isolate ong",
       "duration": 0.67,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-f-ou": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F29.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.924,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ou1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ou1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "duration": 0.54,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-f-u": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F36.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.929,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-wu1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "wu1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "duration": 0.882,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-f-ui": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-wei1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "wei1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.17,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-f-un": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-wen1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "wen1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.75,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-f-v": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F37.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.912,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-yu1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "yu1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "duration": 0.966,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-f-ve": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-yue1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "yue1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.006,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-f-vn": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-yun1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "yun1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.64,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-i-b": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F1.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.79,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-bo1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "bo1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "teaching_mode": "short conventional 呼读音; not a bare consonant or unrelated example character",
+      "speed": 1.42,
+      "duration": 0.704,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-i-c": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F20.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.908,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ci1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ci1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "teaching_mode": "short conventional 呼读音; not a bare consonant or unrelated example character",
+      "speed": 1.42,
+      "duration": 0.854,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-i-ch": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F16.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.877,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-chi1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "chi1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "teaching_mode": "short conventional 呼读音; not a bare consonant or unrelated example character",
+      "speed": 1.42,
+      "duration": 0.783,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-i-d": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F5.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.91,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-de1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "de1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "teaching_mode": "short conventional 呼读音; not a bare consonant or unrelated example character",
+      "speed": 1.42,
+      "duration": 0.759,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-i-f": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F4.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.929,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-fo1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "fo1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "teaching_mode": "short conventional 呼读音; not a bare consonant or unrelated example character",
+      "speed": 1.42,
+      "duration": 0.727,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-i-g": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F9.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.927,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ge1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ge1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "teaching_mode": "short conventional 呼读音; not a bare consonant or unrelated example character",
+      "speed": 1.42,
+      "duration": 0.764,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-i-h": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F11.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.911,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-he1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "he1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "teaching_mode": "short conventional 呼读音; not a bare consonant or unrelated example character",
+      "speed": 1.42,
+      "duration": 0.9,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-i-j": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F12.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.91,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ji1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ji1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "teaching_mode": "short conventional 呼读音; not a bare consonant or unrelated example character",
+      "speed": 1.42,
+      "duration": 0.785,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-i-k": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F10.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.925,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ke1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ke1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "teaching_mode": "short conventional 呼读音; not a bare consonant or unrelated example character",
+      "speed": 1.42,
+      "duration": 0.815,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-i-l": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F8.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.927,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-le1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "le1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "teaching_mode": "short conventional 呼读音; not a bare consonant or unrelated example character",
+      "speed": 1.0,
+      "duration": 0.55,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-i-m": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F3.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.916,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-mo1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "mo1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "teaching_mode": "short conventional 呼读音; not a bare consonant or unrelated example character",
+      "speed": 1.0,
+      "duration": 0.57,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-i-n": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F7.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.917,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ne1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ne1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "teaching_mode": "short conventional 呼读音; not a bare consonant or unrelated example character",
+      "speed": 1.42,
+      "duration": 0.613,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-i-p": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F2.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.88,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-po1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "po1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "teaching_mode": "short conventional 呼读音; not a bare consonant or unrelated example character",
+      "speed": 1.42,
+      "duration": 0.65,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-i-q": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F13.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.914,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-qi1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "qi1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "teaching_mode": "short conventional 呼读音; not a bare consonant or unrelated example character",
+      "speed": 1.42,
+      "duration": 0.708,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-i-r": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F18.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.929,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ri1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ri1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "teaching_mode": "short conventional 呼读音; not a bare consonant or unrelated example character",
+      "speed": 1.42,
+      "duration": 0.708,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-i-s": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F21.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.905,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-si1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "si1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "teaching_mode": "short conventional 呼读音; not a bare consonant or unrelated example character",
+      "speed": 1.42,
+      "duration": 0.919,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-i-sh": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F17.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.922,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-shi1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "shi1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "teaching_mode": "short conventional 呼读音; not a bare consonant or unrelated example character",
+      "speed": 1.42,
+      "duration": 0.891,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-i-t": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F6.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.89,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-te1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "te1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "teaching_mode": "short conventional 呼读音; not a bare consonant or unrelated example character",
+      "speed": 1.42,
+      "duration": 0.854,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-i-w": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F36.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.929,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-wu1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "wu1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "teaching_mode": "short conventional 呼读音; not a bare consonant or unrelated example character",
+      "speed": 1.42,
+      "duration": 0.65,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-i-x": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F14.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.929,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-xi1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "xi1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "teaching_mode": "short conventional 呼读音; not a bare consonant or unrelated example character",
+      "speed": 1.42,
+      "duration": 0.833,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-i-y": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F35.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.89,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-yi1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "yi1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "teaching_mode": "short conventional 呼读音; not a bare consonant or unrelated example character",
+      "speed": 1.42,
+      "duration": 0.65,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-i-z": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F19.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.916,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-zi1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "zi1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "teaching_mode": "short conventional 呼读音; not a bare consonant or unrelated example character",
+      "speed": 1.42,
+      "duration": 0.82,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-i-zh": {
-      "source": "MOE bopomofo symbol recording",
-      "file": "F15.WAV",
-      "license": "CC BY 4.0",
-      "duration": 0.922,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-zhi1.mp3",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "zhi1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
+      "teaching_mode": "short conventional 呼读音; not a bare consonant or unrelated example character",
+      "speed": 1.42,
+      "duration": 0.84,
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-a1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-a1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "a1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.86,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-a3": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-a3.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "a3",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.256,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-a4": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-a4.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "a4",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.51,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-ai2": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-ai2.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ai2",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.074,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-ai3": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-ai3.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ai3",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.218,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-ai4": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-ai4.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ai4",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.55,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-an1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-an1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "an1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.122,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-an3": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-an3.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "an3",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.386,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-an4": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-an4.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "an4",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.55,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-ang2": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-ang2.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ang2",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.062,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-ao1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-ao1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ao1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.55,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-ao3": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-ao3.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ao3",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.254,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-ba1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-ba1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ba1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.74,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-bai2": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-bai2.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "bai2",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.0,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-bei1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-bei1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "bei1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.1,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-bing1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-bing1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "bing1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.62,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-cai3": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-cai3.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "cai3",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.07,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-cao3": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-cao3.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "cao3",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.12,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-che1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-che1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "che1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.122,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-chi1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-chi1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "chi1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.06,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-chong2": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-chong2.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "chong2",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.08,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-ci1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-ci1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ci1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.17,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-ci2": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-ci2.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ci2",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.218,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-da4": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-da4.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "da4",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.46,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-deng1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-deng1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "deng1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.53,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-duo3": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-duo3.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "duo3",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.72,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-e1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-e1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "e1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.7,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-e2": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-e2.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "e2",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.02,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-ei1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-ei1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ei1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.054,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-en2": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-en2.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "en2",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.6,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-eng1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-eng1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "eng1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.88,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-er3": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-er3.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "er3",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.77,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-fan4": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-fan4.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "fan4",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.63,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-fei1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-fei1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "fei1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.074,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-feng1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-feng1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "feng1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.77,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-fo2": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-fo2.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "fo2",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.102,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-ge1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-ge1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ge1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.034,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-gou3": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-gou3.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "gou3",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.75,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-gua1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-gua1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "gua1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.86,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-guo3": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-guo3.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "guo3",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.91,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-ha1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-ha1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ha1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.122,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-hai3": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-hai3.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "hai3",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.05,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-hong2": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-hong2.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "hong2",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.67,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-hua1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-hua1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "hua1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.67,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-huo3": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-huo3.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "huo3",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.09,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-ji1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-ji1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ji1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.052,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-jin1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-jin1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "jin1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.63,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-ka3": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-ka3.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ka3",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.79,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-kou3": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-kou3.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "kou3",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.76,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-la1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-la1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "la1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.902,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-lun2": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-lun2.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "lun2",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.6,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-lv4": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-lv4.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "lv4",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.59,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-ma1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-ma1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ma1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.67,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-ma2": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-ma2.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ma2",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.8,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-ma3": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-ma3.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ma3",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.0,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-ma4": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-ma4.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ma4",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.53,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-mao1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-mao1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "mao1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.65,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-men2": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-men2.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "men2",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.63,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-mi3": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-mi3.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "mi3",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.14,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-mi4": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-mi4.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "mi4",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.59,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-mu4": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-mu4.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "mu4",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.62,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-na3": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-na3.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "na3",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.87,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-niao3": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-niao3.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "niao3",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.87,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-niu2": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-niu2.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "niu2",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.61,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-o1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-o1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "o1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.42,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-ou3": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-ou3.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ou3",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.86,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-pa4": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-pa4.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "pa4",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.61,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-pao3": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-pao3.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "pao3",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.98,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-pi2": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-pi2.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "pi2",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.98,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-ping2": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-ping2.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ping2",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.72,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-qi2": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-qi2.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "qi2",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.266,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-qi4": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-qi4.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "qi4",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.72,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-qing1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-qing1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "qing1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.97,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-ri1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-ri1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ri1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.96,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-ri4": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-ri4.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ri4",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.65,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-san1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-san1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "san1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.69,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-san3": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-san3.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "san3",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.17,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-shan1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-shan1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "shan1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.89,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-shi1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-shi1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "shi1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.218,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-shi2": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-shi2.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "shi2",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.314,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-shou3": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-shou3.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "shou3",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.1,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-shui3": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-shui3.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "shui3",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.01,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-si1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-si1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "si1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.266,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-ta3": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-ta3.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ta3",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.72,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-tai4": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-tai4.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "tai4",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.61,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-tu4": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-tu4.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "tu4",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.5,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-wa1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-wa1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "wa1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.68,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-wei3": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-wei3.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "wei3",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.154,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-wen2": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-wen2.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "wen2",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.75,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-wo3": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-wo3.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "wo3",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.83,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-wu1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-wu1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "wu1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.882,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-wu3": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-wu3.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "wu3",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.33,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-wu4": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-wu4.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "wu4",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.64,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-xi1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-xi1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "xi1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.12,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-xia1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-xia1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "xia1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.59,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-xiang4": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-xiang4.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "xiang4",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.77,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-xiao3": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-xiao3.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "xiao3",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.14,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-xie2": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-xie2.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "xie2",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.176,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-xing1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-xing1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "xing1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.84,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-xiong2": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-xiong2.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "xiong2",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.158,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-ya1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-ya1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ya1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.99,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-yang2": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-yang2.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "yang2",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.074,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-yang4": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-yang4.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "yang4",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.68,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-yao3": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-yao3.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "yao3",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.8,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-ye1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-ye1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ye1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.02,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-ye4": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-ye4.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ye4",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.63,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-yi1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-yi1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "yi1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.87,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-yi2": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-yi2.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "yi2",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.92,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-yi3": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-yi3.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "yi3",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.93,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-yi4": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-yi4.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "yi4",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.53,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-yin1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-yin1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "yin1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.54,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-ying1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-ying1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ying1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.71,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-ying2": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-ying2.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "ying2",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.74,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-you2": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-you2.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "you2",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.77,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-yu1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-yu1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "yu1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.966,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-yu2": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-yu2.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "yu2",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.7,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-yu3": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-yu3.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "yu3",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.83,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-yu4": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-yu4.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "yu4",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.64,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-yuan1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-yuan1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "yuan1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.89,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-yuan2": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-yuan2.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "yuan2",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.88,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-yue1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-yue1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "yue1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.006,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-yue4": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-yue4.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "yue4",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.63,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-yun1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-yun1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "yun1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.64,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-yun2": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-yun2.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "yun2",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.03,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-zhi1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-zhi1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "zhi1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.15,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-zhong1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-zhong1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "zhong1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.8,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-zhu1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-zhu1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "zhu1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 0.974,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-zi1": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-zi1.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "zi1",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.122,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     },
     "py-s-zi3": {
       "source": "Audio-CMN syllable recording",
       "file": "cmn-zi3.mp3",
-      "license": "CC BY-SA 4.0",
+      "speaker": "Chen Wang 王琛",
+      "speaker_region": "Jiangsu, CN",
+      "spoken_pinyin": "zi3",
+      "license": "CC BY-SA 4.0 (repository notice; original tag CC BY-SA 3.0)",
       "duration": 1.04,
-      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+      "changes": "trim silence, peak normalize, encode MP3; brief initial-call clips use conventional supporting vowel; original pitch retained"
     }
   }
 }

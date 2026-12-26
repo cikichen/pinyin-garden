@@ -17,11 +17,11 @@
 - QLOBE Kids 60967634e6cc313c41a5aa8067bed9f0f616176c（CC BY 4.0，参见上述许可证）：Plant Care Captain 的 action-button、instruction-plaque、choice-card；Bean Sprout Watch 的 prompt-banner；Playdough Letter Factory 的 letter-tile；shared/assets/ui/btn-{play,sound,home,back}.png；shared/characters/{maya,leo}/portrait.png。素材做裁剪、尺寸适配、按钮中心颜色变换和贴图集合并，使游戏 UI 可按压、浮动、拖拽。
 - [ZCOOL KuaiLe](https://github.com/googlefonts/zcool-kuaile)，由项目作者按 [SIL OFL 1.1](https://github.com/googlefonts/zcool-kuaile/blob/main/OFL.txt) 发布；仅保留网页使用的字形并转换为 StoryRound.woff。完整许可见 fonts/StoryRound-OFL.txt。拼音教学字形仍使用原有字体。
 
-## 拼音发音录音（独立教学音频，非原有汉字 TTS）
+## 拼音发音录音（统一大陆普通话母语音色）
 
-- 声母的呼读音、单韵母及可一一对应的韵母：2017 © 教育部，國語注音符號手冊-開放部件（台湾）。[原始开放部件与授权](https://language.moe.gov.tw/001/Upload/files/site_content/M0001/juyin/)；此素材依[创用 CC 姓名标示 4.0 国际版本](https://creativecommons.org/licenses/by/4.0/)授权公开。用于对应的普通话拼音教学音；不声称为声母裸辅音或大陆普通话考试级录音。y、w 采用 i、u 对应的呼读音。
-- 声调、完整音节、无对应单注音符号的复/鼻韵母：Audio-CMN (CC BY-SA 4.0, 2015), Chen Wang, Hugo Pierre Lopez；[原始语音库](https://github.com/hugolpz/audio-cmn/tree/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs)；[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。ui、iu、un 等采用完整无声母拼写 wei、you、wen 等相同韵母音值。ong 从 hong 音节裁去声母部分得到。
-- 处理：仅裁去多余静音、淡入淡出、音量归一化、MP3 编码。ong 另外切除开头辅音。所有源文件及调整见 PINYIN_AUDIO_SOURCES.json。改作 Audio-CMN 音频仍使用 CC BY-SA 4.0，其他代码、素材不因此改变授权。不表示原作者对项目背书。
+- 全部拼音点读、声调及例字音节统一选择 Audio-CMN 的 Chen Wang 王琛录音（原始 SWAC 音频标签注明 cmn、CN、Jiangsu、2013），[原始语音库](https://github.com/hugolpz/audio-cmn/tree/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs)。Audio-CMN (CC BY-SA 4.0, 2015), Chen Wang, Hugo Pierre Lopez；原始文件标签 Copyright© 2013 Wang Chen, Lopez Hugo, Vion Nicolas / CC BY-SA 3.0。转换后的本项目音频按 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 提供。
+- 以固定拼音资源键而非汉字字面选择读音。声母采用课堂呼读音，如 b(o)、p(o)、d(e)、zh(i)，原音保留，缩短时不改变音高；这些不是纯辅音本音。韵母采用独立无声母音节的实际音值（例如 e1，不是 é/鹅；ui/iu/un 对应 wei/you/wen）。ong 从 hong 裁去声母部分得到。y/w 为拼写字母，采用 yi/wu 的呼读。
+- 处理包括裁去多余静音、淡入淡出、音量归一化、声母缩时及 MP3 编码；源文件及调整见 PINYIN_AUDIO_SOURCES.json。录音标签只能确认说话人来自中国江苏、母语普通话，不代表普通话水平测试认证或教研审音。保留版权与许可，不表示原作者对项目背书。
 
 ## 游戏背景音乐
 晨光花径（garden）、小兔探险（adventure）、星星收获（reward）：为本项目重新原创编曲与合成，未使用已有音乐、伴奏或第三方采样。生成脚本 tools/compose-bgm.py 随源码提供。
