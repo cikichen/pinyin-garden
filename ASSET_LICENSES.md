@@ -16,3 +16,9 @@
 
 - QLOBE Kids 60967634e6cc313c41a5aa8067bed9f0f616176c（CC BY 4.0，参见上述许可证）：Plant Care Captain 的 action-button、instruction-plaque、choice-card；Bean Sprout Watch 的 prompt-banner；Playdough Letter Factory 的 letter-tile；shared/assets/ui/btn-{play,sound,home,back}.png；shared/characters/{maya,leo}/portrait.png。素材做裁剪、尺寸适配、按钮中心颜色变换和贴图集合并，使游戏 UI 可按压、浮动、拖拽。
 - [ZCOOL KuaiLe](https://github.com/googlefonts/zcool-kuaile)，由项目作者按 [SIL OFL 1.1](https://github.com/googlefonts/zcool-kuaile/blob/main/OFL.txt) 发布；仅保留网页使用的字形并转换为 StoryRound.woff。完整许可见 fonts/StoryRound-OFL.txt。拼音教学字形仍使用原有字体。
+
+## 拼音发音录音（独立教学音频，非原有汉字 TTS）
+
+- 声母的呼读音、单韵母及可一一对应的韵母：2017 © 教育部，國語注音符號手冊-開放部件（台湾）。[原始开放部件与授权](https://language.moe.gov.tw/001/Upload/files/site_content/M0001/juyin/)；此素材依[创用 CC 姓名标示 4.0 国际版本](https://creativecommons.org/licenses/by/4.0/)授权公开。用于对应的普通话拼音教学音；不声称为声母裸辅音或大陆普通话考试级录音。y、w 采用 i、u 对应的呼读音。
+- 声调、完整音节、无对应单注音符号的复/鼻韵母：Audio-CMN (CC BY-SA 4.0, 2015), Chen Wang, Hugo Pierre Lopez；[原始语音库](https://github.com/hugolpz/audio-cmn/tree/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs)；[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。ui、iu、un 等采用完整无声母拼写 wei、you、wen 等相同韵母音值。ong 从 hong 音节裁去声母部分得到。
+- 处理：仅裁去多余静音、淡入淡出、音量归一化、MP3 编码。ong 另外切除开头辅音。所有源文件及调整见 PINYIN_AUDIO_SOURCES.json。改作 Audio-CMN 音频仍使用 CC BY-SA 4.0，其他代码、素材不因此改变授权。不表示原作者对项目背书。

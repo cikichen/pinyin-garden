@@ -103,7 +103,7 @@ wx.onTouchMove(e=>{const t=touchPoint(e);if(!t)return;last=t;if(active)dispatch(
 wx.onTouchEnd(e=>{const t=touchPoint(e)||last;last=null;if(headerAction){const fn=headerAction;headerAction=null;fn();return}if(active&&t)dispatch('touchend',t);active=null});
 wx.onTouchCancel?.(()=>{if(active&&last)dispatch('touchcancel',last);last=null;active=null;headerAction=null});
 wx.onWindowResize?.(()=>{size();draw()});size();
-function asset(path){path=String(path).replace(/^\.\//,'');if(path.startsWith('game-art/storybook/'))return 'art/'+path.slice(9);if(path.startsWith('game-art/')||path.startsWith('fonts/'))return 'extra/'+path;if(path.startsWith('audio/')||path.startsWith('songs/'))return 'sound/'+path;return path}
+function asset(path){path=String(path).replace(/^\.\//,'');if(path.startsWith('game-art/storybook/'))return 'art/'+path.slice(9);if(path.startsWith('game-art/')||path.startsWith('fonts/'))return 'extra/'+path;if(path.startsWith('audio/pinyin/'))return 'pinyin/audio/'+path.slice('audio/pinyin/'.length);if(path.startsWith('audio/')||path.startsWith('songs/'))return 'sound/'+path;return path}
 let storyFont='',pinyinFont='';
 function loadFonts(){coachImage=wx.createImage();coachImage.src='art/storybook/mascot-ready.webp';if(typeof wx.loadFont!=='function')return;try{storyFont=wx.loadFont('extra/fonts/StoryRound.ttf')||'';pinyinFont=wx.loadFont('extra/fonts/Pinyin.ttf')||''}catch(e){console.warn('[Pinyin] local font fallback',e.message)}}
 function fontFamily(f){if(f.includes('StoryRound')&&storyFont)return storyFont;if(f.includes('Pinyin')&&pinyinFont)return pinyinFont;return f}

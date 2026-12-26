@@ -3,7 +3,7 @@
 const env=require('./env');
 const document=env.doc,window=env.win,localStorage=env.localStorage,matchMedia=window.matchMedia;
 const AudioNative=class {
- constructor(src=''){this.a=wx.createInnerAudioContext();this._src='';this._paused=true;this._ended=false;this.listeners={};this.a.onCanplay(()=>this.emit('loadedmetadata'));this.a.onPlay(()=>{this._paused=false;this._ended=false});this.a.onPause(()=>this._paused=true);this.a.onEnded(()=>{this._paused=true;this._ended=true;this.onended?.();this.emit('ended')});this.a.onError(e=>{this._paused=true;this.onerror?.(e);this.emit('error',e)});if(src)this.src=src}
+ constructor(src=''){this.a=wx.createInnerAudioContext();this._src='';this._paused=true;this._ended=false;this.listeners={};this.a.onCanplay(()=>this.emit('loadedmetadata'));this.a.onPlay(()=>{this._paused=false;this._ended=false;this.emit('playing')});this.a.onPause(()=>this._paused=true);this.a.onEnded(()=>{this._paused=true;this._ended=true;this.onended?.();this.emit('ended')});this.a.onError(e=>{this._paused=true;this.onerror?.(e);this.emit('error',e)});if(src)this.src=src}
  emit(k,v){for(const x of this.listeners[k]||[]){x.fn(v);if(x.once)this.listeners[k]=this.listeners[k].filter(y=>y!==x)}}
  addEventListener(k,fn,opt){(this.listeners[k]||(this.listeners[k]=[])).push({fn,once:!!opt?.once})}
  set src(v){this._src=v;this.a.src=env.asset(v);this._ended=false}get src(){return this._src}

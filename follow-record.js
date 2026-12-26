@@ -49,7 +49,7 @@ PinyinScene.prototype.followButton=function(ex,x,y,w,h,hint){
  const scene=this;const say=(text)=>{hint.setText(text).setFontSize(text.length>14?25:30);scene.setStatus(text)};
  const btn=scene.btn(x,y,w,h,'我来读',()=>{
   if(FollowRecorder.active(scene)){FollowRecorder.stop(scene);return}stopAudio();
-  FollowRecorder.run(scene,ex.ch,phase=>{
+  FollowRecorder.run(scene,ex.audioKey,phase=>{
    if(!btn.zone.active)return;
    if(phase==='idle'){btn.txt.setText('我来读');return}
    if(phase==='preparing'){btn.txt.setText('准备…');say('先安静一下，等小兔提示再读。');return}

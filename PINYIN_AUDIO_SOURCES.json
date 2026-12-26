@@ -1,0 +1,1254 @@
+{
+  "version": 1,
+  "files": {
+    "py-f-a": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F22.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.89,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-f-ai": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F26.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.912,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-f-an": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F30.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.914,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-f-ang": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F32.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.901,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-f-ao": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F28.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.917,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-f-e": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F24.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.81,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-f-ei": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F27.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.919,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-f-en": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F31.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.924,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-f-eng": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F33.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.893,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-f-er": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F34.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.929,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-f-i": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F35.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.89,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-f-ie": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ye1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.02,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-f-in": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-yin1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.54,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-f-ing": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ying1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.71,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-f-iu": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-you1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.86,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-f-o": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F23.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.88,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-f-ong": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-hong1.mp3",
+      "license": "CC BY-SA 4.0",
+      "adaptation": "removed onset /x/ at 0.085s to isolate ong",
+      "duration": 0.55,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-f-ong1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-hong1.mp3",
+      "license": "CC BY-SA 4.0",
+      "adaptation": "removed onset /x/ at 0.085s to isolate ong",
+      "duration": 0.55,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-f-ong2": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-hong2.mp3",
+      "license": "CC BY-SA 4.0",
+      "adaptation": "removed onset /x/ at 0.050s to isolate ong",
+      "duration": 0.67,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-f-ou": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F29.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.924,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-f-u": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F36.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.929,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-f-ui": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-wei1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.17,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-f-un": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-wen1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.75,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-f-v": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F37.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.912,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-f-ve": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-yue1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.006,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-f-vn": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-yun1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.64,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-i-b": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F1.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.79,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-i-c": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F20.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.908,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-i-ch": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F16.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.877,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-i-d": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F5.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.91,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-i-f": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F4.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.929,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-i-g": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F9.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.927,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-i-h": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F11.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.911,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-i-j": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F12.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.91,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-i-k": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F10.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.925,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-i-l": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F8.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.927,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-i-m": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F3.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.916,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-i-n": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F7.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.917,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-i-p": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F2.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.88,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-i-q": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F13.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.914,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-i-r": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F18.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.929,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-i-s": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F21.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.905,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-i-sh": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F17.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.922,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-i-t": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F6.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.89,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-i-w": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F36.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.929,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-i-x": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F14.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.929,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-i-y": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F35.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.89,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-i-z": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F19.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.916,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-i-zh": {
+      "source": "MOE bopomofo symbol recording",
+      "file": "F15.WAV",
+      "license": "CC BY 4.0",
+      "duration": 0.922,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-a1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-a1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.86,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-a3": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-a3.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.256,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-a4": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-a4.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.51,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-ai2": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ai2.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.074,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-ai3": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ai3.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.218,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-ai4": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ai4.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.55,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-an1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-an1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.122,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-an3": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-an3.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.386,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-an4": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-an4.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.55,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-ang2": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ang2.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.062,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-ao1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ao1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.55,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-ao3": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ao3.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.254,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-ba1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ba1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.74,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-bai2": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-bai2.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.0,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-bei1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-bei1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.1,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-bing1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-bing1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.62,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-cai3": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-cai3.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.07,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-cao3": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-cao3.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.12,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-che1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-che1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.122,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-chi1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-chi1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.06,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-chong2": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-chong2.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.08,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-ci1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ci1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.17,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-ci2": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ci2.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.218,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-da4": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-da4.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.46,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-deng1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-deng1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.53,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-duo3": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-duo3.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.72,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-e1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-e1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.7,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-e2": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-e2.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.02,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-ei1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ei1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.054,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-en2": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-en2.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.6,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-eng1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-eng1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.88,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-er3": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-er3.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.77,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-fan4": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-fan4.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.63,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-fei1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-fei1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.074,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-feng1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-feng1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.77,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-fo2": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-fo2.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.102,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-ge1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ge1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.034,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-gou3": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-gou3.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.75,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-gua1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-gua1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.86,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-guo3": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-guo3.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.91,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-ha1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ha1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.122,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-hai3": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-hai3.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.05,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-hong2": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-hong2.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.67,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-hua1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-hua1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.67,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-huo3": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-huo3.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.09,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-ji1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ji1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.052,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-jin1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-jin1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.63,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-ka3": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ka3.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.79,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-kou3": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-kou3.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.76,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-la1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-la1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.902,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-lun2": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-lun2.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.6,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-lv4": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-lv4.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.59,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-ma1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ma1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.67,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-ma2": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ma2.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.8,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-ma3": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ma3.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.0,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-ma4": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ma4.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.53,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-mao1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-mao1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.65,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-men2": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-men2.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.63,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-mi3": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-mi3.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.14,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-mi4": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-mi4.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.59,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-mu4": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-mu4.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.62,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-na3": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-na3.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.87,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-niao3": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-niao3.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.87,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-niu2": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-niu2.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.61,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-o1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-o1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.42,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-ou3": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ou3.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.86,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-pa4": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-pa4.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.61,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-pao3": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-pao3.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.98,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-pi2": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-pi2.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.98,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-ping2": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ping2.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.72,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-qi2": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-qi2.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.266,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-qi4": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-qi4.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.72,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-qing1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-qing1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.97,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-ri1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ri1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.96,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-ri4": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ri4.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.65,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-san1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-san1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.69,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-san3": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-san3.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.17,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-shan1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-shan1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.89,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-shi1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-shi1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.218,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-shi2": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-shi2.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.314,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-shou3": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-shou3.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.1,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-shui3": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-shui3.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.01,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-si1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-si1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.266,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-ta3": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ta3.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.72,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-tai4": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-tai4.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.61,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-tu4": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-tu4.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.5,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-wa1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-wa1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.68,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-wei3": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-wei3.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.154,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-wen2": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-wen2.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.75,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-wo3": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-wo3.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.83,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-wu1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-wu1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.882,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-wu3": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-wu3.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.33,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-wu4": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-wu4.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.64,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-xi1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-xi1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.12,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-xia1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-xia1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.59,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-xiang4": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-xiang4.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.77,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-xiao3": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-xiao3.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.14,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-xie2": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-xie2.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.176,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-xing1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-xing1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.84,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-xiong2": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-xiong2.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.158,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-ya1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ya1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.99,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-yang2": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-yang2.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.074,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-yang4": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-yang4.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.68,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-yao3": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-yao3.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.8,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-ye1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ye1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.02,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-ye4": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ye4.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.63,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-yi1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-yi1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.87,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-yi2": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-yi2.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.92,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-yi3": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-yi3.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.93,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-yi4": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-yi4.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.53,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-yin1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-yin1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.54,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-ying1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ying1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.71,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-ying2": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-ying2.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.74,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-you2": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-you2.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.77,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-yu1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-yu1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.966,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-yu2": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-yu2.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.7,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-yu3": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-yu3.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.83,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-yu4": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-yu4.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.64,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-yuan1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-yuan1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.89,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-yuan2": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-yuan2.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.88,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-yue1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-yue1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.006,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-yue4": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-yue4.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.63,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-yun1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-yun1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.64,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-yun2": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-yun2.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.03,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-zhi1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-zhi1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.15,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-zhong1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-zhong1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.8,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-zhu1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-zhu1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 0.974,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-zi1": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-zi1.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.122,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    },
+    "py-s-zi3": {
+      "source": "Audio-CMN syllable recording",
+      "file": "cmn-zi3.mp3",
+      "license": "CC BY-SA 4.0",
+      "duration": 1.04,
+      "changes": "trim silence, peak normalize, encode MP3; initial clips are spoken pedagogical symbol names, not bare consonants"
+    }
+  }
+}

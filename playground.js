@@ -59,7 +59,7 @@ function songStage(s){
  audio.addEventListener('ended',()=>{if(songAudio!==audio)return;$('#songToggle').textContent='▶ 再唱一遍';if(!completed&&!state.songsDone[s.id]){state.songsDone[s.id]=true;completed=true;awardFun();toast('唱完一首歌，获得星星 ⭐');rewardMoment()}else toast('唱得真棒！')});
  tick()
 }
-const bubbleGroups=[{g:()=>groups[0],desc:'适合刚开始学拼音的小朋友'},{g:()=>groups[1],desc:'听例字，找开头的声母'},{g:()=>groups[3],desc:'认识完整音节'}];
+const bubbleGroups=[{g:()=>groups[0],desc:'适合刚开始学拼音的小朋友'},{g:()=>groups[1],desc:'听拼音，找到声母'},{g:()=>groups[3],desc:'认识完整音节'}];
 function bubbleMenu(){
  app.innerHTML=funHeader('🫧 拼音抓泡泡','')+`<section class="whitePanel gameIntro"><div class="giantBubble" aria-hidden="true">a</div><h1>泡泡里藏着拼音！</h1><p>听到声音后，戳中正确的泡泡。<br>不用着急，答错也可以再试。</p></section><div class="bubbleModes">${bubbleGroups.map((q,i)=>{const g=q.g();return `<button class="gameMode" data-mode="${i}" style="--c:${g.color}"><span>${g.icon}</span><div><b>${g.title}</b><small>${q.desc}</small></div><strong>玩一玩</strong></button>`}).join('')}</div>`;bindBack();document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>bubbleStart(bubbleGroups[Number(b.dataset.mode)].g()))
 }
@@ -71,15 +71,15 @@ function bubbleQuestion(){
  if(bs.index>=bs.targets.length){state.gameWins++;save();return funResult('抓泡泡成功','你找到 '+bs.targets.length+' 个拼音泡泡，收集 '+bs.targets.length+' 颗星星！',()=>bubbleStart(bs.g),recordRound('bubble:'+bs.g.id,bs.first,bs.targets.length))}
  const g=bs.g,correct=bs.targets[bs.index],a=g.items[correct],ch=a[2];let done=false;
  const opts=shuffled([correct,...shuffled(g.items.map((_,i)=>i).filter(i=>i!==correct)).slice(0,5)]);
- app.innerHTML=funHeader('🫧 抓泡泡 · '+g.title,(bs.index+1)+' / '+bs.targets.length)+`<section class="bubbleGame"><div class="gameMeter">${bs.targets.map((_,i)=>'<span class="'+(i<bs.index?'caught':i===bs.index?'current':'')+'">'+(i<bs.index?'⭐':'○')+'</span>').join('')}</div><div class="bubblePrompt"><div class="duck" aria-hidden="true">🐢</div><div><h2>听一听，戳泡泡！</h2><p>${g.id==='initial'?'找出例字开头的声母':g.id==='vowel'?'找出你听到的韵母':'找出你听到的整体音节'}</p></div><button id="bubbleListen" class="listen">🔊 听声音</button></div><div class="bubbleField"><div class="waterDecor">🐟<span>🪸</span></div>${opts.map((n,i)=>`<button class="letterBubble color${i%6}" data-bubble="${n}" style="--delay:${i*-0.47}s" aria-label="${g.items[n][0]}">${g.items[n][0]}</button>`).join('')}</div><div class="bubbleFeedback" id="bubbleFeedback" role="status" aria-live="polite">小兔等着你呢！</div></section>`;
- bindBack();const listen=$('#bubbleListen');listen.onclick=()=>speak(ch,listen);speak(ch,listen);
+ app.innerHTML=funHeader('🫧 抓泡泡 · '+g.title,(bs.index+1)+' / '+bs.targets.length)+`<section class="bubbleGame"><div class="gameMeter">${bs.targets.map((_,i)=>'<span class="'+(i<bs.index?'caught':i===bs.index?'current':'')+'">'+(i<bs.index?'⭐':'○')+'</span>').join('')}</div><div class="bubblePrompt"><div class="duck" aria-hidden="true">🐢</div><div><h2>听一听，戳泡泡！</h2><p>${g.id==='initial'?'找出听到的声母':g.id==='vowel'?'找出你听到的韵母':'找出你听到的整体音节'}</p></div><button id="bubbleListen" class="listen">🔊 听声音</button></div><div class="bubbleField"><div class="waterDecor">🐟<span>🪸</span></div>${opts.map((n,i)=>`<button class="letterBubble color${i%6}" data-bubble="${n}" style="--delay:${i*-0.47}s" aria-label="${g.items[n][0]}">${g.items[n][0]}</button>`).join('')}</div><div class="bubbleFeedback" id="bubbleFeedback" role="status" aria-live="polite">小兔等着你呢！</div></section>`;
+ bindBack();const listen=$('#bubbleListen');listen.onclick=()=>speakLesson(g,correct,listen);speakLesson(g,correct,listen);
  document.querySelectorAll('[data-bubble]').forEach(b=>b.onclick=()=>{
   if(done)return;
   if(Number(b.dataset.bubble)===correct){
-   done=true;if(!bs.miss)bs.first++;bs.miss=false;b.classList.add('popped');b.textContent='⭐';awardFun();$('#bubbleFeedback').textContent='答对啦！'+a[1]+' · '+ch+' ⭐';speak(ch,listen);document.querySelectorAll('[data-bubble]').forEach(e=>e.disabled=true);
+   done=true;if(!bs.miss)bs.first++;bs.miss=false;b.classList.add('popped');b.textContent='⭐';awardFun();$('#bubbleFeedback').textContent='答对啦！'+a[1]+' · '+ch+' ⭐';speakLesson(g,correct,listen);document.querySelectorAll('[data-bubble]').forEach(e=>e.disabled=true);
    funTimer=setTimeout(()=>{if(bubbleSession===bs){bs.index++;bubbleQuestion()}},1450);
   }else{
-   bs.wrong++;bs.miss=true;b.classList.add('missed');b.disabled=true;$('#bubbleFeedback').textContent='再听一遍，找一找！';speak(ch,listen)
+   bs.wrong++;bs.miss=true;b.classList.add('missed');b.disabled=true;$('#bubbleFeedback').textContent='再听一遍，找一找！';speakLesson(g,correct,listen)
   }
  })
 }
@@ -99,14 +99,14 @@ function pairClick(b){
  const ps=pairSession;if(!ps||ps.busy)return;
  const i=Number(b.dataset.pair),side=b.dataset.side;
  if(ps.matched.has(i))return;
- if(side==='right')speak(blends[i][3]);
+ if(side==='right')speakPinyin(syllableKey(blends[i][2]));
  if(!ps.first||ps.first.side===side){
   document.querySelectorAll('.pairTile.selected').forEach(el=>el.classList.remove('selected'));
   ps.first={i,side,b};b.classList.add('selected');return
  }
  const first=ps.first;ps.first=null;b.classList.add('selected');ps.busy=true;
  if(first.i===i){
-  ps.matched.add(i);if(!ps.missed.has(i))ps.firstTry++;awardFun();speak(blends[i][3]);
+  ps.matched.add(i);if(!ps.missed.has(i))ps.firstTry++;awardFun();speakPinyin(syllableKey(blends[i][2]));
   for(const el of [first.b,b]){el.classList.remove('selected');el.classList.add('matched');el.disabled=true;el.insertAdjacentHTML('beforeend','<span class="matchStar">⭐</span>')}
   $('#pairFeedback').textContent='配对成功！'+blends[i][2]+' · '+blends[i][3]+' ⭐';$('.pageTop .tag').textContent=ps.matched.size+' / 4 组';
   if(ps.matched.size===4){state.gameWins++;save();funTimer=setTimeout(()=>{if(pairSession===ps)funResult('配对成功','四对好朋友都找到了！你获得 4 颗星星。',pairStart,recordRound('pair',ps.firstTry,4))},1300)}
