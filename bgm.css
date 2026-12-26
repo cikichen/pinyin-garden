@@ -1,0 +1,12 @@
+/* Tactile music toggle stays accessible in both portrait and full-screen. */
+.musicToggle{flex:0 0 auto;display:grid;place-items:center;align-content:center;gap:0;min-width:42px;min-height:42px;padding:3px 6px;border:2px solid #bfd6a7;border-radius:12px;color:#3f6d43;background:#f1f7db;box-shadow:0 3px 0 #a9bc8a;font-weight:900;line-height:1}
+.musicToggle .musicNote{font-size:21px;line-height:1}
+.musicToggle small{font-size:10px;line-height:1.1}
+.musicToggle[aria-pressed="false"]{background:#f2ebe5;color:#806c66;border-color:#d9c9bd;box-shadow:0 3px 0 #c6b6ab}
+.musicToggle[aria-pressed="false"] .musicNote{text-decoration:line-through}
+.musicToggle:active{transform:translateY(2px);box-shadow:0 1px 0 #a9bc8a}
+.phaserGameTitle{min-width:0}
+@media(max-width:360px){.musicToggle{min-width:36px;min-height:38px;padding:2px 3px}.musicToggle .musicNote{font-size:18px}.musicToggle small{font-size:9px}.phaserBar{gap:3px}.phaserGameTitle{overflow:hidden}.phaserGameTitle strong{font-size:11px}}
+@media(orientation:landscape) and (max-height:600px){.musicToggle{min-width:36px;min-height:36px;padding:3px}.musicToggle small{font-size:9px}}
+
+@media(orientation:landscape) and (max-height:540px){.phaserGameTitle{order:-1;width:100%;flex:0 0 100%;text-align:center;flex-direction:row;align-items:center;justify-content:space-between}.phaserGameTitle>b{font-size:15px}.phaserGameTitle strong{white-space:nowrap}.phaserBar{justify-content:space-between}.gameBack,.phaserStar,.musicToggle,.phaserFull{flex:0 0 auto}}

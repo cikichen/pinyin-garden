@@ -5,9 +5,9 @@ const FollowRecorder=(()=>{
  let task=null,consent=false;
  const mediaReady=()=>!!(navigator.mediaDevices?.getUserMedia&&window.MediaRecorder&&(window.AudioContext||window.webkitAudioContext));
  function release(t){clearTimeout(t.timer);clearTimeout(t.leadTimer);t.timer=null;t.leadTimer=null;t.stream?.getTracks().forEach(k=>k.stop());t.stream=null;t.modal?.remove();t.modal=null;t.chunks=[];if(t.ctx){t.ctx.close().catch(()=>{});t.ctx=null}}
- function cancel(owner){const t=task;if(!t||owner&&t.owner!==owner)return;task=null;t.cancelled=true;t.update?.('idle');try{if(t.rec?.state==='recording')t.rec.stop()}catch(e){}release(t)}
+ function cancel(owner){const t=task;if(!t||owner&&t.owner!==owner)return;task=null;SceneMusic?.setRecording(false);t.cancelled=true;t.update?.('idle');try{if(t.rec?.state==='recording')t.rec.stop()}catch(e){}release(t)}
  function active(owner){return task?.owner===owner&&!task.cancelled}
- function finish(t,result){if(task!==t)return;task=null;release(t);t.cb(result)}
+ function finish(t,result){if(task!==t)return;task=null;SceneMusic?.setRecording(false);release(t);t.cb(result)}
  function stop(owner){const t=task;if(t?.owner!==owner)return;if(t.rec?.state==='recording'){t.update('analyzing');try{t.rec.stop()}catch(e){finish(t,{kind:'uncertain',message:'没能完成录音，再试一次吧。'})}}else if(t.modal){cancel(owner)}}
  function askParent(t){
   if(consent)return Promise.resolve(true);
@@ -39,7 +39,7 @@ const FollowRecorder=(()=>{
    rec.start();t.update('preparing');t.leadTimer=setTimeout(()=>{if(task===t&&rec.state==='recording')t.update('recording')},350);t.timer=setTimeout(()=>stop(t.owner),3000)
   }catch(e){if(task===t)finish(t,{kind:'unavailable',message:'麦克风未开启，可重试或直接去玩。'})}
  }
- function run(owner,word,update,cb){if(active(owner)){stop(owner);return}cancel();const t={owner,word,update,cb,chunks:[]};task=t;capture(t)}
+ function run(owner,word,update,cb){if(active(owner)){stop(owner);return}cancel();const t={owner,word,update,cb,chunks:[]};task=t;SceneMusic?.setRecording(true);capture(t)}
  document.addEventListener('visibilitychange',()=>{if(document.hidden)cancel()});window.addEventListener('pagehide',()=>cancel());
  return {run,cancel,active,stop};
 })();

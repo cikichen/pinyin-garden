@@ -26,7 +26,7 @@ module.exports=function layout(i,menu){
   footer=rect(x,y+hh+gap,ww,bottom-y-hh-gap);
  }
  const headerW=side?ww+gap+footer.w:ww;
- const header={h:headH,cx:x+headerW/2,labelW:Math.max(60,headerW-142),back:rect(x,top,64,headH),stars:rect(x+headerW-64,top,64,headH)};
+ const musicW=43,header={h:headH,cx:x+64+(headerW-128-musicW)/2,labelW:Math.max(48,headerW-140-musicW),back:rect(x,top,64,headH),stars:rect(x+headerW-64,top,64,headH),music:rect(x+headerW-64-musicW,top,musicW-4,headH)};
  const f=footer,pad=8,actionH=clamp(f.h*.255,34,52),actionY=f.y+f.h-actionH-pad;
  let coach,bubble,hear,restart;
  if(side){

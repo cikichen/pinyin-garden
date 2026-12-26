@@ -15,7 +15,7 @@ function guideLabel(g,n){return g.id==='blend'?g.items[n][2]:g.items[n][0]}
 function guideExample(g,n){const a=g.items[n];return g.id==='blend'?{py:a[2],ch:a[3],icon:a[4],hint:'声母轻短，韵母响亮，连起来读',audioKey:lessonAudioKey(g,n)}:{py:g.id==='tones'?a[0]:a[1],ch:a[2],icon:a[3],audioKey:lessonAudioKey(g,n),hint:g.id==='initial'?'声母读得又轻又短':g.id==='whole'?'这个音节直接读':g.id==='tones'?a[4]:a[4]||'听拼音本身，跟着读'}}
 Object.assign(PinyinScene.prototype,{
  guideHome(){
-  this.clear();this.hubBackground('garden');
+  SceneMusic?.setTrack('garden');this.clear();this.hubBackground('garden');
   const {step,item,units}=guidePos(),u=units[step];const done=step===units.length,phase=done?5:u.phase;
   this.heading('小兔学拼音','零基础也能学会 · 一次学一点');
   const pet=this.image(350,222,'turtle',260,235);
@@ -46,7 +46,7 @@ Object.assign(PinyinScene.prototype,{
   this.guideTeach();
  },
  guideTeach(){
-  const {g,start,end,phase}=this.guideUnit,n=start+this.guideIndex,a=g.items[n],ex=guideExample(g,n),label=guideLabel(g,n);
+  SceneMusic?.setTrack(null);const {g,start,end,phase}=this.guideUnit,n=start+this.guideIndex,a=g.items[n],ex=guideExample(g,n),label=guideLabel(g,n);
   this.clear();this.hubBackground('garden');this.progress(this.guideIndex,end-start);this.heading('①  听一听，跟着读',GUIDE_NAMES[phase]+' · '+(this.guideIndex+1)+' / '+(end-start));this.pinyinTarget=ex.audioKey;
   // A letter is a physical toy tile, not text on a website card.
   let letterToy,exampleToy,exampleX,exampleY;
@@ -86,7 +86,7 @@ Object.assign(PinyinScene.prototype,{
   this.setStatus('先听声音，点金色按钮跟读（可跳过），再点绿色按钮。');
  },
  guidePlay(){
-  const {g,start,end,phase}=this.guideUnit,n=start+this.guideIndex,ex=guideExample(g,n),label=guideLabel(g,n);
+  SceneMusic?.setTrack('adventure');const {g,start,end,phase}=this.guideUnit,n=start+this.guideIndex,ex=guideExample(g,n),label=guideLabel(g,n);
   this.clear();this.hubBackground('garden');this.progress(this.guideIndex,end-start);this.heading('②  找到拼音种子','点正确的种子，帮小兔种花');this.pinyinTarget=ex.audioKey;
   const clue=g.id==='initial'?'找对应的声母':g.id==='final'?'找对应的韵母':g.id==='tones'?'找正确的声调':'找对应的拼音';
   this.toyArt(350,222,'plaque-small',610,165,true);const exampleToy=this.icon(156,221,ex.icon,96);
@@ -111,7 +111,7 @@ Object.assign(PinyinScene.prototype,{
   this.hear();
  },
  guideReview(){
-  const {g,start,end}=this.guideUnit,idx=this.guideReviewIndex||0,n=start+idx;
+  SceneMusic?.setTrack(null);const {g,start,end}=this.guideUnit,idx=this.guideReviewIndex||0,n=start+idx;
   if(n>=end){if(!this.guideReplay){state.guide={step:this.guideStep+1,item:0};save()}return this.guideWin()}
   const ex=guideExample(g,n),label=guideLabel(g,n),reviewTheme=['garden','forge','train','bubble','pair','magic'][this.guideUnit.phase];
   this.clear();this.hubBackground(reviewTheme);this.progress(idx,end-start);this.heading('③  听音找拼音','不看答案也试一试，答错没关系');this.pinyinTarget=ex.audioKey;
@@ -124,7 +124,7 @@ Object.assign(PinyinScene.prototype,{
   this.hearOverride=()=>speakPinyin(ex.audioKey);this.setStatus('点击声音按钮，选择刚学过的拼音。有困难可以看提示。')
  },
  guideWin(){
-  this.clear();this.hubBackground('garden');this.scenePlate('celebration');this.heading('小关完成！','你又学会了几个新拼音');
+  SceneMusic?.setTrack('reward');this.clear();this.hubBackground('garden');this.scenePlate('celebration');this.heading('小关完成！','你又学会了几个新拼音');
   const t=this.image(330,236,'trophy',200,175);this.image(548,245,'turtle',150,150);this.reactMascot('cheer');if(!this.reduce)this.tweens.add({targets:t,y:226,duration:1100,yoyo:true,repeat:-1,ease:'Sine.easeInOut'});
   for(let i=0;i<3;i++){const star=this.image(350+(i-1)*136,397,'star',113,104);if(!this.reduce){star.setAlpha(.2);this.tweens.add({targets:star,alpha:1,y:388,duration:300,delay:i*140,ease:'Back.easeOut'})}}
   const pos=guidePos(),finished=pos.step===pos.units.length;

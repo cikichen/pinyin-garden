@@ -18,14 +18,14 @@ const stateInit=take(app,'const toneGroup=','let playing=null');
 const stats=take(app,'function seen(g,i)','function render(').split('\n').filter(l=>!l.startsWith('function mark')&&!l.startsWith('const progress=')).join('\n');
 let scene=take(arcade,'class PinyinScene','// Mode selection').replace("super('pinyin')","super('pinyin-'+epoch)");
 const constants=take(arcade,'const A_COL=','function closePhaser');
-const shared=[read('data.js'),read('pinyin-audio.js'),read('adventure-data.js'),read('songs.js'),rewards.slice(0,rewards.indexOf('function rewardMoment()')),stateInit,stats,constants,scene,read('hub.js'),read('guided.js'),read('storybook.js').replace(' preload(){',' preload(){env.patchSceneLoader(this.load);'),read('toy-ui.js').replace('spec.fontFamily;probe.font=font','env.fontFamily(spec.fontFamily);probe.font=font').replace(/const font=n=>n\+'px StoryRound[^;]+;/,"const font=n=>n+'px '+env.fontFamily('StoryRound, sans-serif');"),read('character-motion.js'),follow.slice(follow.indexOf('const followClear='))].join('\n');
+const shared=[read('data.js'),read('scene-music.js'),read('pinyin-audio.js'),read('adventure-data.js'),read('songs.js'),rewards.slice(0,rewards.indexOf('function rewardMoment()')),stateInit,stats,constants,scene,read('hub.js'),read('guided.js'),read('storybook.js').replace(' preload(){',' preload(){env.patchSceneLoader(this.load);'),read('toy-ui.js').replace('spec.fontFamily;probe.font=font','env.fontFamily(spec.fontFamily);probe.font=font').replace(/const font=n=>n\+'px StoryRound[^;]+;/,"const font=n=>n+'px '+env.fontFamily('StoryRound, sans-serif');"),read('character-motion.js'),follow.slice(follow.indexOf('const followClear='))].join('\n');
 const platform=fs.readFileSync(path.join(__dirname,'platform.js'),'utf8');
 const migrate=`if(!localStorage.getItem(KEY)){const v=wx.getStorageSync('pinyin-garden-wx-v1');if(v&&v.version===1){state.seen=v.seen||{};state.stars=v.stars||0;state.followRead=v.followRead||{};state.guide=v.guide||{step:0,item:0};state.reward.garden=v.reward?.flowers||{};state.songsDone=v.songs||{};for(const k of Object.keys(v.reward?.trophies||{}))state.reward.levels['guide:'+k]=3;state.gameWins=Object.keys(v.reward?.trophies||{}).length+Object.keys(v.reward?.games||{}).length;for(const k of ['forge','magic','train'])if(v.reward?.games?.[k])state.badges[k]=true;save()}}env.hud.stars=String(state.stars);`;
-const start=`const QA_MODE=${qa};function save(){if(!QA_MODE)localStorage.setItem(KEY,JSON.stringify(state));env.hud.stars=String(state.stars)}\n${migrate}\nmodule.exports={start(){if(QA_MODE){state={seen:{},followRead:{},stars:0,quizWins:0,gameWins:0,songsDone:{},badges:{},treasures:{},reward:initRewards(null),guide:{step:0,item:0}}}launchPhaser('guide');if(QA_MODE)runQA()}};`;
+const start=`const QA_MODE=${qa};function save(){if(!QA_MODE)localStorage.setItem(KEY,JSON.stringify(state));env.hud.stars=String(state.stars)}\n${migrate}\nmodule.exports={start(){if(QA_MODE){state={seen:{},followRead:{},stars:0,quizWins:0,gameWins:0,songsDone:{},badges:{},treasures:{},reward:initRewards(null),guide:{step:0,item:0}}}SceneMusic=createSceneMusic({storage:localStorage,makeAudio:src=>new AudioNative(src),busy:()=>!!playing||!!songAudio&&!songAudio.paused,onChange:v=>{env.hud.musicEnabled=v}});SceneMusic.start();launchPhaser('guide');if(QA_MODE)runQA()}};`;
 const qaRunner=qa?read('wx-port/qa-runner.js'):'';
 write(path.join(out,'shared-game.js'),platform+'\nconst ARCADE_W=700,ARCADE_H=760;\n'+shared+'\n'+start+'\n'+qaRunner);
 write(path.join(out,'project.config.json'),JSON.stringify(conf,null,2));
-write(path.join(out,'game.json'),JSON.stringify({deviceOrientation:'portrait',subpackages:[{name:'art',root:'art/'},{name:'extra',root:'extra/'},{name:'sound',root:'sound/'},{name:'pinyin',root:'pinyin/'}]},null,2));
+write(path.join(out,'game.json'),JSON.stringify({deviceOrientation:'portrait',subpackages:[{name:'art',root:'art/'},{name:'extra',root:'extra/'},{name:'sound',root:'sound/'},{name:'pinyin',root:'pinyin/'},{name:'music',root:'music/'}]},null,2));
 copy(path.join(root,'game-art/storybook'),path.join(out,'art/storybook'));
 for(const f of ['twemoji','kenney'])copy(path.join(root,'game-art',f),path.join(out,'extra/game-art',f));
 fs.mkdirSync(path.join(out,'extra/game-art'),{recursive:true});
@@ -34,7 +34,8 @@ for(const f of ['crown.svg'])copy(path.join(root,'game-art',f),path.join(out,'ex
 copy(path.join(__dirname,'crown.png'),path.join(out,'extra/game-art/crown.png'));
 for(const f of ['audio','songs']){if(f==='audio'){for(const a of fs.readdirSync(path.join(root,f)))if(a.endsWith('.mp3'))copy(path.join(root,f,a),path.join(out,'sound',f,a))}else copy(path.join(root,f),path.join(out,'sound',f))}
 for(const [key,buffer] of Object.entries(require('../tools/read-pinyin-bank.cjs')))write(path.join(out,'pinyin/audio',key+'.mp3'),buffer);
-for(const f of ['art','extra','sound','pinyin'])write(path.join(out,f,'game.js'),"'use strict';\n");
+copy(path.join(root,'bgm'),path.join(out,'music/bgm'));
+for(const f of ['art','extra','sound','pinyin','music'])write(path.join(out,f,'game.js'),"'use strict';\n");
 copy(path.join(__dirname,'fonts'),path.join(out,'extra/fonts'));copy(path.join(root,'fonts/StoryRound-OFL.txt'),path.join(out,'licenses/StoryRound-OFL.txt'));copy(path.join(root,'fonts/Andika-LICENSE.txt'),path.join(out,'licenses/Andika-LICENSE.txt'));
 copy(path.join(root,'ASSET_LICENSES.md'),path.join(out,'licenses/ASSET_LICENSES.md'));
 copy(path.join(root,'vendor/PHASER-LICENSE.txt'),path.join(out,'licenses/PHASER-LICENSE.txt'));

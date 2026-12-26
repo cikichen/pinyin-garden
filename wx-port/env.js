@@ -47,7 +47,7 @@ if(typeof requestAnimationFrame!=='function')expose('requestAnimationFrame',fn=>
 if(typeof cancelAnimationFrame!=='function')expose('cancelAnimationFrame',clearTimeout);
 Object.assign(win,{document:doc,navigator:n,Image,HTMLCanvasElement:renderer.constructor,HTMLImageElement:wx.createImage().constructor,HTMLElement:Object,Element:Object,HTMLVideoElement:function(){},HTMLAudioElement:function(){},location:{href:'',protocol:'https:',origin:'',search:''},localStorage,innerWidth:700,innerHeight:760,devicePixelRatio:1,screen:{width:700,height:760},scrollX:0,scrollY:0,pageXOffset:0,pageYOffset:0,matchMedia:()=>({matches:false,addListener:noop,removeListener:noop}),getComputedStyle:()=>({getPropertyValue:()=>'',display:'block',position:'static'}),ontouchstart:null,requestAnimationFrame:typeof requestAnimationFrame==='function'?requestAnimationFrame:fn=>setTimeout(()=>fn(Date.now()),16),cancelAnimationFrame:typeof cancelAnimationFrame==='function'?cancelAnimationFrame:clearTimeout,performance:typeof performance!=='undefined'?performance:{now:()=>Date.now()}});
 html.ontouchstart=null;
-let coachImage=null;let box={x:0,y:0,w:1,h:1},hud={title:'拼音乐园',progress:'',status:'',stars:'0'},onHome=noop,onProgress=noop,back=noop,onHear=noop,onRestart=noop;
+let coachImage=null;let box={x:0,y:0,w:1,h:1},hud={title:'拼音乐园',progress:'',status:'',stars:'0'},onHome=noop,onProgress=noop,back=noop,onHear=noop,onRestart=noop,onMusic=noop,onGesture=noop;
 const sx=screen.getContext('2d');
 // Pure responsive layout: keep the game large, reserve a real bottom safe area,
  // and place the coach and controls into the remaining space instead of a fixed strip.
@@ -75,6 +75,7 @@ function draw(){
  rounded(x-2,y-2,ww+4,hh+4,'#c6a96f',12);sx.drawImage(renderer,x,y,ww,hh);
  button(header.back,hud.backLabel||'‹ 地图','#d9edbd','#a3c287','#436a3e');
  text(hud.title,header.cx,top+header.h*.30,15,'#284c35',header.labelW);text(hud.progress,header.cx,top+header.h*.73,12,'#658053',header.labelW);
+ button(header.music,hud.musicEnabled===false?'静音':'♫ 音乐',hud.musicEnabled===false?'#f0e8df':'#d9edbd',hud.musicEnabled===false?'#cbb9a9':'#a3c287','#436a3e');
  button(header.stars,'⭐ '+hud.stars,'#ffefb8','#d9b66d','#7d5423');
  rounded(footer.x,footer.y,footer.w,footer.h,'#cfb47b',15);rounded(footer.x+2,footer.y+2,footer.w-4,footer.h-4,'#fff7dc',14);
  const avatar=coach.avatar;
@@ -94,8 +95,8 @@ function dispatch(type,t){const b=box,p={identifier:t.id,target:renderer,clientX
  if(type==='touchstart')input.isOver=true;input[name]?.(e);
  }else renderer.dispatchEvent(e)}
 function inside(t,r){return t.x>=r.x&&t.x<=r.x+r.w&&t.y>=r.y&&t.y<=r.y+r.h}
-wx.onTouchStart(e=>{last=touchPoint(e);if(!last)return;const t=last,b=box;headerAction=null;active=false;
- if(inside(t,b.header.back))headerAction=back;else if(inside(t,b.header.stars))headerAction=onProgress;
+wx.onTouchStart(e=>{last=touchPoint(e);if(!last)return;onGesture();const t=last,b=box;headerAction=null;active=false;
+ if(inside(t,b.header.back))headerAction=back;else if(inside(t,b.header.stars))headerAction=onProgress;else if(inside(t,b.header.music))headerAction=onMusic;
  else if(inside(t,b.hear))headerAction=onHear;else if(inside(t,b.restart))headerAction=onRestart;
  else if(inside(t,b.coach.avatar))headerAction=onHear;
  else{active=inside(t,b);if(active)dispatch('touchstart',t)}});
@@ -103,7 +104,7 @@ wx.onTouchMove(e=>{const t=touchPoint(e);if(!t)return;last=t;if(active)dispatch(
 wx.onTouchEnd(e=>{const t=touchPoint(e)||last;last=null;if(headerAction){const fn=headerAction;headerAction=null;fn();return}if(active&&t)dispatch('touchend',t);active=null});
 wx.onTouchCancel?.(()=>{if(active&&last)dispatch('touchcancel',last);last=null;active=null;headerAction=null});
 wx.onWindowResize?.(()=>{size();draw()});size();
-function asset(path){path=String(path).replace(/^\.\//,'');if(path.startsWith('game-art/storybook/'))return 'art/'+path.slice(9);if(path.startsWith('game-art/')||path.startsWith('fonts/'))return 'extra/'+path;if(path.startsWith('audio/pinyin/'))return 'pinyin/audio/'+path.slice('audio/pinyin/'.length);if(path.startsWith('audio/')||path.startsWith('songs/'))return 'sound/'+path;return path}
+function asset(path){path=String(path).replace(/^\.\//,'');if(path.startsWith('game-art/storybook/'))return 'art/'+path.slice(9);if(path.startsWith('game-art/')||path.startsWith('fonts/'))return 'extra/'+path;if(path.startsWith('bgm/'))return 'music/'+path;if(path.startsWith('audio/pinyin/'))return 'pinyin/audio/'+path.slice('audio/pinyin/'.length);if(path.startsWith('audio/')||path.startsWith('songs/'))return 'sound/'+path;return path}
 let storyFont='',pinyinFont='';
 function loadFonts(){coachImage=wx.createImage();coachImage.src='art/storybook/mascot-ready.webp';if(typeof wx.loadFont!=='function')return;try{storyFont=wx.loadFont('extra/fonts/StoryRound.ttf')||'';pinyinFont=wx.loadFont('extra/fonts/Pinyin.ttf')||''}catch(e){console.warn('[Pinyin] local font fallback',e.message)}}
 function fontFamily(f){if(f.includes('StoryRound')&&storyFont)return storyFont;if(f.includes('Pinyin')&&pinyinFont)return pinyinFont;return f}
@@ -124,4 +125,4 @@ class LocalXHR{
 }
 win.XMLHttpRequest=LocalXHR;
 function patchLoader(Phaser){} // instance methods are patched before each scene's preload
-module.exports={screen,renderer,loading,draw,asset,patchLoader,patchSceneLoader,LocalXHR,loadFonts,fontFamily,tapVirtual,hud,setInput(fn){getInput=fn},setActions(a){back=a.back;onProgress=a.progress;onHear=a.hear;onRestart=a.restart},expose,doc,win,navigator:n,Image,localStorage};
+module.exports={screen,renderer,loading,draw,asset,patchLoader,patchSceneLoader,LocalXHR,loadFonts,fontFamily,tapVirtual,hud,setInput(fn){getInput=fn},setActions(a){back=a.back;onProgress=a.progress;onHear=a.hear;onRestart=a.restart;onMusic=a.music||noop;onGesture=a.gesture||noop},expose,doc,win,navigator:n,Image,localStorage};

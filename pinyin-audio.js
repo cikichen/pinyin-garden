@@ -32,7 +32,7 @@ function lessonAudioKey(g,n){
 function exampleAudioKey(g,n){const a=g.items[n];return syllableKey(g.id==='blend'?a[2]:g.id==='tones'?a[0]:a[1])}
 function speakPinyin(key,button=null,onPlayed=()=>{},onDone=()=>{}){
  if(!/^py-(i|f|s)-[a-z]+[1-5]?$/.test(key)){toast('这段拼音示范暂时不可用');return}
- stopAudio();
+ stopAudio();SceneMusic?.beforeVoice();
  let url,release=()=>{};
  if(typeof PINYIN_CLIPS!=='undefined'){
   const b64=PINYIN_CLIPS[key];if(!b64){toast('这段拼音示范暂时不可用');return}

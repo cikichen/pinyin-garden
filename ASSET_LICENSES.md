@@ -22,3 +22,6 @@
 - 声母的呼读音、单韵母及可一一对应的韵母：2017 © 教育部，國語注音符號手冊-開放部件（台湾）。[原始开放部件与授权](https://language.moe.gov.tw/001/Upload/files/site_content/M0001/juyin/)；此素材依[创用 CC 姓名标示 4.0 国际版本](https://creativecommons.org/licenses/by/4.0/)授权公开。用于对应的普通话拼音教学音；不声称为声母裸辅音或大陆普通话考试级录音。y、w 采用 i、u 对应的呼读音。
 - 声调、完整音节、无对应单注音符号的复/鼻韵母：Audio-CMN (CC BY-SA 4.0, 2015), Chen Wang, Hugo Pierre Lopez；[原始语音库](https://github.com/hugolpz/audio-cmn/tree/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs)；[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。ui、iu、un 等采用完整无声母拼写 wei、you、wen 等相同韵母音值。ong 从 hong 音节裁去声母部分得到。
 - 处理：仅裁去多余静音、淡入淡出、音量归一化、MP3 编码。ong 另外切除开头辅音。所有源文件及调整见 PINYIN_AUDIO_SOURCES.json。改作 Audio-CMN 音频仍使用 CC BY-SA 4.0，其他代码、素材不因此改变授权。不表示原作者对项目背书。
+
+## 游戏背景音乐
+晨光花径（garden）、小兔探险（adventure）、星星收获（reward）：为本项目重新原创编曲与合成，未使用已有音乐、伴奏或第三方采样。生成脚本 tools/compose-bgm.py 随源码提供。
